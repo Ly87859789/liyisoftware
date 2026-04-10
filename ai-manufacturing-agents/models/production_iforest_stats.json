@@ -1,0 +1,26 @@
+{
+  "cost": {
+    "mu": 125.95157142857144,
+    "sigma": 5.1412464837256895
+  },
+  "mean": {
+    "mu": 100.70021833333334,
+    "sigma": 1.3702669378878887
+  },
+  "std": {
+    "mu": 1.263762142857143,
+    "sigma": 0.40858838336303405
+  },
+  "window": 14,
+  "feature_columns": [
+    "z_cost",
+    "z_mean",
+    "z_std",
+    "z_cost_roll_mean_14",
+    "z_cost_roll_std_14",
+    "z_mean_roll_mean_14",
+    "z_mean_roll_std_14",
+    "z_std_roll_mean_14",
+    "z_std_roll_std_14"
+  ]
+}

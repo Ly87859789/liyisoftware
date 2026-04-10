@@ -1,0 +1,1211 @@
+2026-04-02 11:28:49,029:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 11:28:49,029:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 11:28:49,029:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 11:28:49,029:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 11:28:53,007:INFO:PyCaret AnomalyExperiment
+2026-04-02 11:28:53,007:INFO:Logging name: anomaly-default-name
+2026-04-02 11:28:53,007:INFO:ML Usecase: MLUsecase.ANOMALY
+2026-04-02 11:28:53,007:INFO:version 3.3.2
+2026-04-02 11:28:53,007:INFO:Initializing setup()
+2026-04-02 11:28:53,007:INFO:self.USI: a50a
+2026-04-02 11:28:53,007:INFO:self._variable_keys: {'gpu_param', 'X', 'exp_name_log', 'logging_param', 'idx', 'exp_id', '_ml_usecase', '_available_plots', 'USI', 'data', 'seed', 'log_plots_param', 'n_jobs_param', 'memory', 'gpu_n_jobs_param', 'pipeline', 'html_param'}
+2026-04-02 11:28:53,007:INFO:Checking environment
+2026-04-02 11:28:53,007:INFO:python_version: 3.10.18
+2026-04-02 11:28:53,007:INFO:python_build: ('main', 'Jun  5 2025 13:08:55')
+2026-04-02 11:28:53,007:INFO:machine: AMD64
+2026-04-02 11:28:53,025:INFO:platform: Windows-10-10.0.26200-SP0
+2026-04-02 11:28:53,025:INFO:Memory: svmem(total=34138931200, available=20095328256, percent=41.1, used=14043602944, free=20095328256)
+2026-04-02 11:28:53,025:INFO:Physical Core: 14
+2026-04-02 11:28:53,025:INFO:Logical Core: 20
+2026-04-02 11:28:53,025:INFO:Checking libraries
+2026-04-02 11:28:53,025:INFO:System:
+2026-04-02 11:28:53,025:INFO:    python: 3.10.18 | packaged by Anaconda, Inc. | (main, Jun  5 2025, 13:08:55) [MSC v.1929 64 bit (AMD64)]
+2026-04-02 11:28:53,025:INFO:executable: C:\Users\RXH2025\.conda\envs\huggingface-gpu\python.exe
+2026-04-02 11:28:53,025:INFO:   machine: Windows-10-10.0.26200-SP0
+2026-04-02 11:28:53,025:INFO:PyCaret required dependencies:
+2026-04-02 11:28:53,219:INFO:                 pip: 25.1
+2026-04-02 11:28:53,220:INFO:          setuptools: 78.1.1
+2026-04-02 11:28:53,220:INFO:             pycaret: 3.3.2
+2026-04-02 11:28:53,220:INFO:             IPython: 8.37.0
+2026-04-02 11:28:53,220:INFO:          ipywidgets: 8.1.7
+2026-04-02 11:28:53,220:INFO:                tqdm: 4.67.1
+2026-04-02 11:28:53,220:INFO:               numpy: 1.26.4
+2026-04-02 11:28:53,220:INFO:              pandas: 2.1.4
+2026-04-02 11:28:53,220:INFO:              jinja2: 3.1.6
+2026-04-02 11:28:53,220:INFO:               scipy: 1.11.4
+2026-04-02 11:28:53,220:INFO:              joblib: 1.3.2
+2026-04-02 11:28:53,220:INFO:             sklearn: 1.4.2
+2026-04-02 11:28:53,220:INFO:                pyod: 2.0.6
+2026-04-02 11:28:53,220:INFO:            imblearn: 0.14.1
+2026-04-02 11:28:53,220:INFO:   category_encoders: 2.7.0
+2026-04-02 11:28:53,220:INFO:            lightgbm: 4.6.0
+2026-04-02 11:28:53,220:INFO:               numba: 0.62.1
+2026-04-02 11:28:53,220:INFO:            requests: 2.32.5
+2026-04-02 11:28:53,220:INFO:          matplotlib: 3.7.5
+2026-04-02 11:28:53,220:INFO:          scikitplot: 0.3.7
+2026-04-02 11:28:53,220:INFO:         yellowbrick: 1.5
+2026-04-02 11:28:53,220:INFO:              plotly: 6.5.1
+2026-04-02 11:28:53,220:INFO:    plotly-resampler: Not installed
+2026-04-02 11:28:53,220:INFO:             kaleido: 1.2.0
+2026-04-02 11:28:53,220:INFO:           schemdraw: 0.15
+2026-04-02 11:28:53,220:INFO:         statsmodels: 0.14.6
+2026-04-02 11:28:53,220:INFO:              sktime: 0.26.0
+2026-04-02 11:28:53,220:INFO:               tbats: 1.1.3
+2026-04-02 11:28:53,220:INFO:            pmdarima: 2.0.4
+2026-04-02 11:28:53,220:INFO:              psutil: 7.0.0
+2026-04-02 11:28:53,220:INFO:          markupsafe: 2.1.5
+2026-04-02 11:28:53,220:INFO:             pickle5: Not installed
+2026-04-02 11:28:53,220:INFO:         cloudpickle: 3.1.1
+2026-04-02 11:28:53,220:INFO:         deprecation: 2.1.0
+2026-04-02 11:28:53,220:INFO:              xxhash: 3.5.0
+2026-04-02 11:28:53,220:INFO:           wurlitzer: Not installed
+2026-04-02 11:28:53,220:INFO:PyCaret optional dependencies:
+2026-04-02 11:28:59,809:INFO:                shap: Not installed
+2026-04-02 11:28:59,809:INFO:           interpret: Not installed
+2026-04-02 11:28:59,809:INFO:                umap: Not installed
+2026-04-02 11:28:59,809:INFO:     ydata_profiling: Not installed
+2026-04-02 11:28:59,809:INFO:  explainerdashboard: Not installed
+2026-04-02 11:28:59,809:INFO:             autoviz: Not installed
+2026-04-02 11:28:59,809:INFO:           fairlearn: Not installed
+2026-04-02 11:28:59,809:INFO:          deepchecks: Not installed
+2026-04-02 11:28:59,809:INFO:             xgboost: 3.1.2
+2026-04-02 11:28:59,809:INFO:            catboost: Not installed
+2026-04-02 11:28:59,809:INFO:              kmodes: Not installed
+2026-04-02 11:28:59,809:INFO:             mlxtend: Not installed
+2026-04-02 11:28:59,809:INFO:       statsforecast: Not installed
+2026-04-02 11:28:59,809:INFO:        tune_sklearn: Not installed
+2026-04-02 11:28:59,809:INFO:                 ray: Not installed
+2026-04-02 11:28:59,809:INFO:            hyperopt: Not installed
+2026-04-02 11:28:59,809:INFO:              optuna: Not installed
+2026-04-02 11:28:59,809:INFO:               skopt: Not installed
+2026-04-02 11:28:59,809:INFO:              mlflow: Not installed
+2026-04-02 11:28:59,809:INFO:              gradio: 5.45.0
+2026-04-02 11:28:59,809:INFO:             fastapi: 0.121.2
+2026-04-02 11:28:59,809:INFO:             uvicorn: 0.38.0
+2026-04-02 11:28:59,809:INFO:              m2cgen: Not installed
+2026-04-02 11:28:59,809:INFO:           evidently: Not installed
+2026-04-02 11:28:59,809:INFO:               fugue: Not installed
+2026-04-02 11:28:59,809:INFO:           streamlit: Not installed
+2026-04-02 11:28:59,809:INFO:             prophet: Not installed
+2026-04-02 11:28:59,809:INFO:None
+2026-04-02 11:28:59,809:INFO:Set up data.
+2026-04-02 11:28:59,811:INFO:Set up index.
+2026-04-02 11:28:59,811:INFO:Assigning column types.
+2026-04-02 11:28:59,813:INFO:Engine successfully changes for model 'kmeans' to 'sklearn'.
+2026-04-02 11:29:00,899:INFO:Engine successfully changes for model 'dbscan' to 'sklearn'.
+2026-04-02 11:29:00,903:INFO:Preparing preprocessing pipeline...
+2026-04-02 11:29:00,903:INFO:Set up simple imputation.
+2026-04-02 11:29:00,911:INFO:Finished creating preprocessing pipeline.
+2026-04-02 11:29:00,918:INFO:Pipeline: Pipeline(memory=FastMemory(location=C:\Users\RXH2025\AppData\Local\Temp\joblib),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['z_cost', 'z_mean', 'z_std',
+                                             'z_cost_roll_mean_14',
+                                             'z_cost_roll_std_14',
+                                             'z_mean_roll_mean_14',
+                                             'z_mean_roll_std_14',
+                                             'z_std_roll_mean_14',
+                                             'z_std_roll_std_14'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent')))])
+2026-04-02 11:29:00,918:INFO:Creating final display dataframe.
+2026-04-02 11:29:00,931:INFO:Setup _display_container:                Description                 Value
+0               Session id                    42
+1      Original data shape              (407, 9)
+2   Transformed data shape              (407, 9)
+3         Numeric features                     9
+4               Preprocess                  True
+5          Imputation type                simple
+6       Numeric imputation                  mean
+7   Categorical imputation                  mode
+8                 CPU Jobs                    -1
+9                  Use GPU                 False
+10          Log Experiment                 False
+11         Experiment Name  anomaly-default-name
+12                     USI                  a50a
+2026-04-02 11:29:00,934:INFO:setup() successfully completed in 7.93s...............
+2026-04-02 11:29:00,934:INFO:Initializing create_model()
+2026-04-02 11:29:00,934:INFO:create_model(self=<pycaret.anomaly.oop.AnomalyExperiment object at 0x00000160B433ACB0>, estimator=iforest, num_clusters=4, fraction=0.04, ground_truth=None, round=4, fit_kwargs=None, experiment_custom_tags=None, verbose=True, system=True, add_to_model_list=True, raise_num_clusters=False, display=None, kwargs={})
+2026-04-02 11:29:00,934:INFO:Checking exceptions
+2026-04-02 11:29:00,943:INFO:Importing untrained model
+2026-04-02 11:29:00,943:INFO:Isolation Forest Imported successfully
+2026-04-02 11:29:00,943:INFO:Fitting Model
+2026-04-02 11:29:01,085:INFO:IForest(behaviour='new', bootstrap=False, contamination=0.04,
+    max_features=1.0, max_samples='auto', n_estimators=100, n_jobs=-1,
+    random_state=42, verbose=0)
+2026-04-02 11:29:01,085:INFO:create_models() successfully completed......................................
+2026-04-02 11:29:01,085:INFO:Uploading results into container
+2026-04-02 11:29:01,085:INFO:Uploading model into container now
+2026-04-02 11:29:01,085:INFO:_master_model_container: 1
+2026-04-02 11:29:01,085:INFO:_display_container: 1
+2026-04-02 11:29:01,085:INFO:IForest(behaviour='new', bootstrap=False, contamination=0.04,
+    max_features=1.0, max_samples='auto', n_estimators=100, n_jobs=-1,
+    random_state=42, verbose=0)
+2026-04-02 11:29:01,085:INFO:create_model() successfully completed......................................
+2026-04-02 11:29:57,365:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 11:29:57,366:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 11:29:57,366:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 11:29:57,366:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 11:29:58,275:INFO:PyCaret AnomalyExperiment
+2026-04-02 11:29:58,275:INFO:Logging name: anomaly-default-name
+2026-04-02 11:29:58,275:INFO:ML Usecase: MLUsecase.ANOMALY
+2026-04-02 11:29:58,275:INFO:version 3.3.2
+2026-04-02 11:29:58,275:INFO:Initializing setup()
+2026-04-02 11:29:58,275:INFO:self.USI: 15ae
+2026-04-02 11:29:58,275:INFO:self._variable_keys: {'seed', 'memory', 'exp_id', '_available_plots', 'n_jobs_param', 'pipeline', 'html_param', 'exp_name_log', 'gpu_param', 'USI', 'idx', 'log_plots_param', 'data', 'X', 'gpu_n_jobs_param', '_ml_usecase', 'logging_param'}
+2026-04-02 11:29:58,275:INFO:Checking environment
+2026-04-02 11:29:58,275:INFO:python_version: 3.10.18
+2026-04-02 11:29:58,275:INFO:python_build: ('main', 'Jun  5 2025 13:08:55')
+2026-04-02 11:29:58,275:INFO:machine: AMD64
+2026-04-02 11:29:58,292:INFO:platform: Windows-10-10.0.26200-SP0
+2026-04-02 11:29:58,292:INFO:Memory: svmem(total=34138931200, available=20012314624, percent=41.4, used=14126616576, free=20012314624)
+2026-04-02 11:29:58,292:INFO:Physical Core: 14
+2026-04-02 11:29:58,292:INFO:Logical Core: 20
+2026-04-02 11:29:58,292:INFO:Checking libraries
+2026-04-02 11:29:58,292:INFO:System:
+2026-04-02 11:29:58,293:INFO:    python: 3.10.18 | packaged by Anaconda, Inc. | (main, Jun  5 2025, 13:08:55) [MSC v.1929 64 bit (AMD64)]
+2026-04-02 11:29:58,293:INFO:executable: C:\Users\RXH2025\.conda\envs\huggingface-gpu\python.exe
+2026-04-02 11:29:58,293:INFO:   machine: Windows-10-10.0.26200-SP0
+2026-04-02 11:29:58,293:INFO:PyCaret required dependencies:
+2026-04-02 11:29:58,335:INFO:                 pip: 25.1
+2026-04-02 11:29:58,335:INFO:          setuptools: 78.1.1
+2026-04-02 11:29:58,335:INFO:             pycaret: 3.3.2
+2026-04-02 11:29:58,335:INFO:             IPython: 8.37.0
+2026-04-02 11:29:58,335:INFO:          ipywidgets: 8.1.7
+2026-04-02 11:29:58,335:INFO:                tqdm: 4.67.1
+2026-04-02 11:29:58,335:INFO:               numpy: 1.26.4
+2026-04-02 11:29:58,335:INFO:              pandas: 2.1.4
+2026-04-02 11:29:58,335:INFO:              jinja2: 3.1.6
+2026-04-02 11:29:58,335:INFO:               scipy: 1.11.4
+2026-04-02 11:29:58,335:INFO:              joblib: 1.3.2
+2026-04-02 11:29:58,335:INFO:             sklearn: 1.4.2
+2026-04-02 11:29:58,335:INFO:                pyod: 2.0.6
+2026-04-02 11:29:58,335:INFO:            imblearn: 0.14.1
+2026-04-02 11:29:58,335:INFO:   category_encoders: 2.7.0
+2026-04-02 11:29:58,335:INFO:            lightgbm: 4.6.0
+2026-04-02 11:29:58,335:INFO:               numba: 0.62.1
+2026-04-02 11:29:58,335:INFO:            requests: 2.32.5
+2026-04-02 11:29:58,335:INFO:          matplotlib: 3.7.5
+2026-04-02 11:29:58,335:INFO:          scikitplot: 0.3.7
+2026-04-02 11:29:58,335:INFO:         yellowbrick: 1.5
+2026-04-02 11:29:58,335:INFO:              plotly: 6.5.1
+2026-04-02 11:29:58,335:INFO:    plotly-resampler: Not installed
+2026-04-02 11:29:58,335:INFO:             kaleido: 1.2.0
+2026-04-02 11:29:58,335:INFO:           schemdraw: 0.15
+2026-04-02 11:29:58,335:INFO:         statsmodels: 0.14.6
+2026-04-02 11:29:58,335:INFO:              sktime: 0.26.0
+2026-04-02 11:29:58,335:INFO:               tbats: 1.1.3
+2026-04-02 11:29:58,335:INFO:            pmdarima: 2.0.4
+2026-04-02 11:29:58,335:INFO:              psutil: 7.0.0
+2026-04-02 11:29:58,335:INFO:          markupsafe: 2.1.5
+2026-04-02 11:29:58,335:INFO:             pickle5: Not installed
+2026-04-02 11:29:58,335:INFO:         cloudpickle: 3.1.1
+2026-04-02 11:29:58,335:INFO:         deprecation: 2.1.0
+2026-04-02 11:29:58,335:INFO:              xxhash: 3.5.0
+2026-04-02 11:29:58,335:INFO:           wurlitzer: Not installed
+2026-04-02 11:29:58,335:INFO:PyCaret optional dependencies:
+2026-04-02 11:30:01,848:INFO:                shap: Not installed
+2026-04-02 11:30:01,848:INFO:           interpret: Not installed
+2026-04-02 11:30:01,848:INFO:                umap: Not installed
+2026-04-02 11:30:01,848:INFO:     ydata_profiling: Not installed
+2026-04-02 11:30:01,848:INFO:  explainerdashboard: Not installed
+2026-04-02 11:30:01,848:INFO:             autoviz: Not installed
+2026-04-02 11:30:01,848:INFO:           fairlearn: Not installed
+2026-04-02 11:30:01,848:INFO:          deepchecks: Not installed
+2026-04-02 11:30:01,848:INFO:             xgboost: 3.1.2
+2026-04-02 11:30:01,848:INFO:            catboost: Not installed
+2026-04-02 11:30:01,848:INFO:              kmodes: Not installed
+2026-04-02 11:30:01,848:INFO:             mlxtend: Not installed
+2026-04-02 11:30:01,848:INFO:       statsforecast: Not installed
+2026-04-02 11:30:01,848:INFO:        tune_sklearn: Not installed
+2026-04-02 11:30:01,848:INFO:                 ray: Not installed
+2026-04-02 11:30:01,848:INFO:            hyperopt: Not installed
+2026-04-02 11:30:01,848:INFO:              optuna: Not installed
+2026-04-02 11:30:01,848:INFO:               skopt: Not installed
+2026-04-02 11:30:01,848:INFO:              mlflow: Not installed
+2026-04-02 11:30:01,848:INFO:              gradio: 5.45.0
+2026-04-02 11:30:01,848:INFO:             fastapi: 0.121.2
+2026-04-02 11:30:01,848:INFO:             uvicorn: 0.38.0
+2026-04-02 11:30:01,848:INFO:              m2cgen: Not installed
+2026-04-02 11:30:01,848:INFO:           evidently: Not installed
+2026-04-02 11:30:01,848:INFO:               fugue: Not installed
+2026-04-02 11:30:01,848:INFO:           streamlit: Not installed
+2026-04-02 11:30:01,848:INFO:             prophet: Not installed
+2026-04-02 11:30:01,848:INFO:None
+2026-04-02 11:30:01,848:INFO:Set up data.
+2026-04-02 11:30:01,923:INFO:Set up index.
+2026-04-02 11:30:01,923:INFO:Assigning column types.
+2026-04-02 11:30:01,924:INFO:Engine successfully changes for model 'kmeans' to 'sklearn'.
+2026-04-02 11:30:02,078:INFO:Engine successfully changes for model 'dbscan' to 'sklearn'.
+2026-04-02 11:30:02,080:INFO:Preparing preprocessing pipeline...
+2026-04-02 11:30:02,080:INFO:Set up simple imputation.
+2026-04-02 11:30:02,089:INFO:Finished creating preprocessing pipeline.
+2026-04-02 11:30:02,092:INFO:Pipeline: Pipeline(memory=FastMemory(location=C:\Users\RXH2025\AppData\Local\Temp\joblib),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['z_cost', 'z_mean', 'z_std',
+                                             'z_cost_roll_mean_14',
+                                             'z_cost_roll_std_14',
+                                             'z_mean_roll_mean_14',
+                                             'z_mean_roll_std_14',
+                                             'z_std_roll_mean_14',
+                                             'z_std_roll_std_14'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent')))])
+2026-04-02 11:30:02,092:INFO:Creating final display dataframe.
+2026-04-02 11:30:02,103:INFO:Setup _display_container:                Description                 Value
+0               Session id                    42
+1      Original data shape              (407, 9)
+2   Transformed data shape              (407, 9)
+3         Numeric features                     9
+4               Preprocess                  True
+5          Imputation type                simple
+6       Numeric imputation                  mean
+7   Categorical imputation                  mode
+8                 CPU Jobs                    -1
+9                  Use GPU                 False
+10          Log Experiment                 False
+11         Experiment Name  anomaly-default-name
+12                     USI                  15ae
+2026-04-02 11:30:02,105:INFO:setup() successfully completed in 3.83s...............
+2026-04-02 11:30:02,105:INFO:Initializing create_model()
+2026-04-02 11:30:02,105:INFO:create_model(self=<pycaret.anomaly.oop.AnomalyExperiment object at 0x0000024BEFEEACB0>, estimator=iforest, num_clusters=4, fraction=0.04, ground_truth=None, round=4, fit_kwargs=None, experiment_custom_tags=None, verbose=True, system=True, add_to_model_list=True, raise_num_clusters=False, display=None, kwargs={})
+2026-04-02 11:30:02,105:INFO:Checking exceptions
+2026-04-02 11:30:02,113:INFO:Importing untrained model
+2026-04-02 11:30:02,114:INFO:Isolation Forest Imported successfully
+2026-04-02 11:30:02,114:INFO:Fitting Model
+2026-04-02 11:30:02,230:INFO:IForest(behaviour='new', bootstrap=False, contamination=0.04,
+    max_features=1.0, max_samples='auto', n_estimators=100, n_jobs=-1,
+    random_state=42, verbose=0)
+2026-04-02 11:30:02,230:INFO:create_models() successfully completed......................................
+2026-04-02 11:30:02,230:INFO:Uploading results into container
+2026-04-02 11:30:02,230:INFO:Uploading model into container now
+2026-04-02 11:30:02,230:INFO:_master_model_container: 1
+2026-04-02 11:30:02,230:INFO:_display_container: 1
+2026-04-02 11:30:02,230:INFO:IForest(behaviour='new', bootstrap=False, contamination=0.04,
+    max_features=1.0, max_samples='auto', n_estimators=100, n_jobs=-1,
+    random_state=42, verbose=0)
+2026-04-02 11:30:02,230:INFO:create_model() successfully completed......................................
+2026-04-02 11:31:58,553:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 11:31:58,553:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 11:31:58,553:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 11:31:58,553:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 11:31:59,462:INFO:PyCaret AnomalyExperiment
+2026-04-02 11:31:59,462:INFO:Logging name: anomaly-default-name
+2026-04-02 11:31:59,462:INFO:ML Usecase: MLUsecase.ANOMALY
+2026-04-02 11:31:59,462:INFO:version 3.3.2
+2026-04-02 11:31:59,462:INFO:Initializing setup()
+2026-04-02 11:31:59,462:INFO:self.USI: 4e38
+2026-04-02 11:31:59,462:INFO:self._variable_keys: {'memory', 'idx', 'USI', 'html_param', '_available_plots', 'n_jobs_param', 'log_plots_param', '_ml_usecase', 'exp_id', 'gpu_n_jobs_param', 'data', 'X', 'seed', 'gpu_param', 'exp_name_log', 'pipeline', 'logging_param'}
+2026-04-02 11:31:59,462:INFO:Checking environment
+2026-04-02 11:31:59,462:INFO:python_version: 3.10.18
+2026-04-02 11:31:59,462:INFO:python_build: ('main', 'Jun  5 2025 13:08:55')
+2026-04-02 11:31:59,462:INFO:machine: AMD64
+2026-04-02 11:31:59,479:INFO:platform: Windows-10-10.0.26200-SP0
+2026-04-02 11:31:59,480:INFO:Memory: svmem(total=34138931200, available=19914084352, percent=41.7, used=14224846848, free=19914084352)
+2026-04-02 11:31:59,480:INFO:Physical Core: 14
+2026-04-02 11:31:59,480:INFO:Logical Core: 20
+2026-04-02 11:31:59,480:INFO:Checking libraries
+2026-04-02 11:31:59,480:INFO:System:
+2026-04-02 11:31:59,480:INFO:    python: 3.10.18 | packaged by Anaconda, Inc. | (main, Jun  5 2025, 13:08:55) [MSC v.1929 64 bit (AMD64)]
+2026-04-02 11:31:59,480:INFO:executable: C:\Users\RXH2025\.conda\envs\huggingface-gpu\python.exe
+2026-04-02 11:31:59,480:INFO:   machine: Windows-10-10.0.26200-SP0
+2026-04-02 11:31:59,480:INFO:PyCaret required dependencies:
+2026-04-02 11:31:59,522:INFO:                 pip: 25.1
+2026-04-02 11:31:59,522:INFO:          setuptools: 78.1.1
+2026-04-02 11:31:59,522:INFO:             pycaret: 3.3.2
+2026-04-02 11:31:59,522:INFO:             IPython: 8.37.0
+2026-04-02 11:31:59,522:INFO:          ipywidgets: 8.1.7
+2026-04-02 11:31:59,522:INFO:                tqdm: 4.67.1
+2026-04-02 11:31:59,522:INFO:               numpy: 1.26.4
+2026-04-02 11:31:59,522:INFO:              pandas: 2.1.4
+2026-04-02 11:31:59,522:INFO:              jinja2: 3.1.6
+2026-04-02 11:31:59,522:INFO:               scipy: 1.11.4
+2026-04-02 11:31:59,522:INFO:              joblib: 1.3.2
+2026-04-02 11:31:59,522:INFO:             sklearn: 1.4.2
+2026-04-02 11:31:59,522:INFO:                pyod: 2.0.6
+2026-04-02 11:31:59,522:INFO:            imblearn: 0.14.1
+2026-04-02 11:31:59,522:INFO:   category_encoders: 2.7.0
+2026-04-02 11:31:59,522:INFO:            lightgbm: 4.6.0
+2026-04-02 11:31:59,522:INFO:               numba: 0.62.1
+2026-04-02 11:31:59,522:INFO:            requests: 2.32.5
+2026-04-02 11:31:59,522:INFO:          matplotlib: 3.7.5
+2026-04-02 11:31:59,522:INFO:          scikitplot: 0.3.7
+2026-04-02 11:31:59,522:INFO:         yellowbrick: 1.5
+2026-04-02 11:31:59,522:INFO:              plotly: 6.5.1
+2026-04-02 11:31:59,522:INFO:    plotly-resampler: Not installed
+2026-04-02 11:31:59,522:INFO:             kaleido: 1.2.0
+2026-04-02 11:31:59,522:INFO:           schemdraw: 0.15
+2026-04-02 11:31:59,522:INFO:         statsmodels: 0.14.6
+2026-04-02 11:31:59,522:INFO:              sktime: 0.26.0
+2026-04-02 11:31:59,522:INFO:               tbats: 1.1.3
+2026-04-02 11:31:59,522:INFO:            pmdarima: 2.0.4
+2026-04-02 11:31:59,522:INFO:              psutil: 7.0.0
+2026-04-02 11:31:59,522:INFO:          markupsafe: 2.1.5
+2026-04-02 11:31:59,522:INFO:             pickle5: Not installed
+2026-04-02 11:31:59,522:INFO:         cloudpickle: 3.1.1
+2026-04-02 11:31:59,522:INFO:         deprecation: 2.1.0
+2026-04-02 11:31:59,522:INFO:              xxhash: 3.5.0
+2026-04-02 11:31:59,522:INFO:           wurlitzer: Not installed
+2026-04-02 11:31:59,522:INFO:PyCaret optional dependencies:
+2026-04-02 11:32:03,063:INFO:                shap: Not installed
+2026-04-02 11:32:03,063:INFO:           interpret: Not installed
+2026-04-02 11:32:03,063:INFO:                umap: Not installed
+2026-04-02 11:32:03,063:INFO:     ydata_profiling: Not installed
+2026-04-02 11:32:03,063:INFO:  explainerdashboard: Not installed
+2026-04-02 11:32:03,063:INFO:             autoviz: Not installed
+2026-04-02 11:32:03,063:INFO:           fairlearn: Not installed
+2026-04-02 11:32:03,063:INFO:          deepchecks: Not installed
+2026-04-02 11:32:03,063:INFO:             xgboost: 3.1.2
+2026-04-02 11:32:03,063:INFO:            catboost: Not installed
+2026-04-02 11:32:03,063:INFO:              kmodes: Not installed
+2026-04-02 11:32:03,063:INFO:             mlxtend: Not installed
+2026-04-02 11:32:03,063:INFO:       statsforecast: Not installed
+2026-04-02 11:32:03,063:INFO:        tune_sklearn: Not installed
+2026-04-02 11:32:03,063:INFO:                 ray: Not installed
+2026-04-02 11:32:03,063:INFO:            hyperopt: Not installed
+2026-04-02 11:32:03,063:INFO:              optuna: Not installed
+2026-04-02 11:32:03,063:INFO:               skopt: Not installed
+2026-04-02 11:32:03,063:INFO:              mlflow: Not installed
+2026-04-02 11:32:03,064:INFO:              gradio: 5.45.0
+2026-04-02 11:32:03,064:INFO:             fastapi: 0.121.2
+2026-04-02 11:32:03,064:INFO:             uvicorn: 0.38.0
+2026-04-02 11:32:03,064:INFO:              m2cgen: Not installed
+2026-04-02 11:32:03,064:INFO:           evidently: Not installed
+2026-04-02 11:32:03,064:INFO:               fugue: Not installed
+2026-04-02 11:32:03,064:INFO:           streamlit: Not installed
+2026-04-02 11:32:03,064:INFO:             prophet: Not installed
+2026-04-02 11:32:03,064:INFO:None
+2026-04-02 11:32:03,064:INFO:Set up data.
+2026-04-02 11:32:03,136:INFO:Set up index.
+2026-04-02 11:32:03,136:INFO:Assigning column types.
+2026-04-02 11:32:03,137:INFO:Engine successfully changes for model 'kmeans' to 'sklearn'.
+2026-04-02 11:32:03,332:INFO:Engine successfully changes for model 'dbscan' to 'sklearn'.
+2026-04-02 11:32:03,334:INFO:Preparing preprocessing pipeline...
+2026-04-02 11:32:03,335:INFO:Set up simple imputation.
+2026-04-02 11:32:03,345:INFO:Finished creating preprocessing pipeline.
+2026-04-02 11:32:03,349:INFO:Pipeline: Pipeline(memory=FastMemory(location=C:\Users\RXH2025\AppData\Local\Temp\joblib),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['z_cost', 'z_mean', 'z_std',
+                                             'z_cost_roll_mean_14',
+                                             'z_cost_roll_std_14',
+                                             'z_mean_roll_mean_14',
+                                             'z_mean_roll_std_14',
+                                             'z_std_roll_mean_14',
+                                             'z_std_roll_std_14'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent')))])
+2026-04-02 11:32:03,349:INFO:Creating final display dataframe.
+2026-04-02 11:32:03,360:INFO:Setup _display_container:                Description                 Value
+0               Session id                    42
+1      Original data shape              (407, 9)
+2   Transformed data shape              (407, 9)
+3         Numeric features                     9
+4               Preprocess                  True
+5          Imputation type                simple
+6       Numeric imputation                  mean
+7   Categorical imputation                  mode
+8                 CPU Jobs                    -1
+9                  Use GPU                 False
+10          Log Experiment                 False
+11         Experiment Name  anomaly-default-name
+12                     USI                  4e38
+2026-04-02 11:32:03,364:INFO:setup() successfully completed in 3.9s...............
+2026-04-02 11:32:03,364:INFO:Initializing create_model()
+2026-04-02 11:32:03,364:INFO:create_model(self=<pycaret.anomaly.oop.AnomalyExperiment object at 0x0000018C845F6D70>, estimator=iforest, num_clusters=4, fraction=0.04, ground_truth=None, round=4, fit_kwargs=None, experiment_custom_tags=None, verbose=True, system=True, add_to_model_list=True, raise_num_clusters=False, display=None, kwargs={})
+2026-04-02 11:32:03,364:INFO:Checking exceptions
+2026-04-02 11:32:03,374:INFO:Importing untrained model
+2026-04-02 11:32:03,375:INFO:Isolation Forest Imported successfully
+2026-04-02 11:32:03,375:INFO:Fitting Model
+2026-04-02 11:32:03,514:INFO:IForest(behaviour='new', bootstrap=False, contamination=0.04,
+    max_features=1.0, max_samples='auto', n_estimators=100, n_jobs=-1,
+    random_state=42, verbose=0)
+2026-04-02 11:32:03,514:INFO:create_models() successfully completed......................................
+2026-04-02 11:32:03,514:INFO:Uploading results into container
+2026-04-02 11:32:03,514:INFO:Uploading model into container now
+2026-04-02 11:32:03,514:INFO:_master_model_container: 1
+2026-04-02 11:32:03,514:INFO:_display_container: 1
+2026-04-02 11:32:03,514:INFO:IForest(behaviour='new', bootstrap=False, contamination=0.04,
+    max_features=1.0, max_samples='auto', n_estimators=100, n_jobs=-1,
+    random_state=42, verbose=0)
+2026-04-02 11:32:03,514:INFO:create_model() successfully completed......................................
+2026-04-02 11:32:03,595:INFO:Initializing save_model()
+2026-04-02 11:32:03,595:INFO:save_model(model=IForest(behaviour='new', bootstrap=False, contamination=0.04,
+    max_features=1.0, max_samples='auto', n_estimators=100, n_jobs=-1,
+    random_state=42, verbose=0), model_name=D:\cursor_projects\smart_manufact\ai-manufacturing-agents\models\production_iforest, prep_pipe_=Pipeline(memory=FastMemory(location=C:\Users\RXH2025\AppData\Local\Temp\joblib),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['z_cost', 'z_mean', 'z_std',
+                                             'z_cost_roll_mean_14',
+                                             'z_cost_roll_std_14',
+                                             'z_mean_roll_mean_14',
+                                             'z_mean_roll_std_14',
+                                             'z_std_roll_mean_14',
+                                             'z_std_roll_std_14'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent')))]), verbose=False, use_case=MLUsecase.ANOMALY, kwargs={})
+2026-04-02 11:32:03,595:INFO:Adding model into prep_pipe
+2026-04-02 11:32:03,624:INFO:D:\cursor_projects\smart_manufact\ai-manufacturing-agents\models\production_iforest.pkl saved in current working directory
+2026-04-02 11:32:03,627:INFO:Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['z_cost', 'z_mean', 'z_std',
+                                             'z_cost_roll_mean_14',
+                                             'z_cost_roll_std_14',
+                                             'z_mean_roll_mean_14',
+                                             'z_mean_roll_std_14',
+                                             'z_std_roll_mean_14',
+                                             'z_std_roll_std_14'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 IForest(behaviour='new', contamination=0.04, n_jobs=-1, random_state=42))])
+2026-04-02 11:32:03,627:INFO:save_model() successfully completed......................................
+2026-04-02 11:32:03,704:INFO:Initializing predict_model()
+2026-04-02 11:32:03,704:INFO:predict_model(self=<pycaret.anomaly.oop.AnomalyExperiment object at 0x0000018C845F6D70>, estimator=IForest(behaviour='new', bootstrap=False, contamination=0.04,
+    max_features=1.0, max_samples='auto', n_estimators=100, n_jobs=-1,
+    random_state=42, verbose=0), ml_usecase=None)
+2026-04-02 11:32:03,710:WARNING:C:\Users\RXH2025\.conda\envs\huggingface-gpu\lib\site-packages\sklearn\base.py:486: UserWarning: X has feature names, but IsolationForest was fitted without feature names
+  warnings.warn(
+
+2026-04-02 11:32:03,712:WARNING:C:\Users\RXH2025\.conda\envs\huggingface-gpu\lib\site-packages\sklearn\base.py:486: UserWarning: X has feature names, but IsolationForest was fitted without feature names
+  warnings.warn(
+
+2026-04-02 11:32:34,693:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 11:32:34,693:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 11:32:34,693:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 11:32:34,693:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 11:32:35,592:INFO:Initializing load_model()
+2026-04-02 11:32:35,592:INFO:load_model(model_name=D:\cursor_projects\smart_manufact\ai-manufacturing-agents\models\production_iforest, platform=None, authentication=None, verbose=True)
+2026-04-02 11:32:35,831:INFO:Initializing predict_model()
+2026-04-02 11:32:35,831:INFO:predict_model(self=<pycaret.anomaly.oop.AnomalyExperiment object at 0x000002157E374A00>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['z_cost', 'z_mean', 'z_std',
+                                             'z_cost_roll_mean_14',
+                                             'z_cost_roll_std_14',
+                                             'z_mean_roll_mean_14',
+                                             'z_mean_roll_std_14',
+                                             'z_std_roll_mean_14',
+                                             'z_std_roll_std_14'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 IForest(behaviour='new', contamination=0.04, n_jobs=-1, random_state=42))]), ml_usecase=None)
+2026-04-02 11:32:35,831:INFO:Set up data.
+2026-04-02 11:32:35,835:WARNING:C:\Users\RXH2025\.conda\envs\huggingface-gpu\lib\site-packages\sklearn\base.py:486: UserWarning: X has feature names, but IsolationForest was fitted without feature names
+  warnings.warn(
+
+2026-04-02 11:32:35,838:WARNING:C:\Users\RXH2025\.conda\envs\huggingface-gpu\lib\site-packages\sklearn\base.py:486: UserWarning: X has feature names, but IsolationForest was fitted without feature names
+  warnings.warn(
+
+2026-04-02 11:32:35,842:WARNING:C:\Users\RXH2025\.conda\envs\huggingface-gpu\lib\site-packages\sklearn\metrics\_classification.py:1509: UndefinedMetricWarning: Recall is ill-defined and being set to 0.0 in labels with no true samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+
+2026-04-02 11:32:35,843:WARNING:C:\Users\RXH2025\.conda\envs\huggingface-gpu\lib\site-packages\sklearn\metrics\_classification.py:1509: UndefinedMetricWarning: Recall is ill-defined and being set to 0.0 in labels with no true samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+
+2026-04-02 11:32:35,845:WARNING:C:\Users\RXH2025\.conda\envs\huggingface-gpu\lib\site-packages\sklearn\metrics\_classification.py:1509: UndefinedMetricWarning: Recall is ill-defined and being set to 0.0 in labels with no true samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+
+2026-04-02 11:38:16,642:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 11:38:16,643:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 11:38:16,643:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 11:38:16,643:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 11:38:17,572:INFO:PyCaret AnomalyExperiment
+2026-04-02 11:38:17,572:INFO:Logging name: anomaly-default-name
+2026-04-02 11:38:17,572:INFO:ML Usecase: MLUsecase.ANOMALY
+2026-04-02 11:38:17,572:INFO:version 3.3.2
+2026-04-02 11:38:17,573:INFO:Initializing setup()
+2026-04-02 11:38:17,573:INFO:self.USI: ef34
+2026-04-02 11:38:17,573:INFO:self._variable_keys: {'X', 'memory', 'html_param', 'seed', 'exp_id', '_ml_usecase', 'n_jobs_param', 'pipeline', 'gpu_n_jobs_param', 'logging_param', '_available_plots', 'data', 'log_plots_param', 'exp_name_log', 'gpu_param', 'idx', 'USI'}
+2026-04-02 11:38:17,573:INFO:Checking environment
+2026-04-02 11:38:17,573:INFO:python_version: 3.10.18
+2026-04-02 11:38:17,573:INFO:python_build: ('main', 'Jun  5 2025 13:08:55')
+2026-04-02 11:38:17,573:INFO:machine: AMD64
+2026-04-02 11:38:17,591:INFO:platform: Windows-10-10.0.26200-SP0
+2026-04-02 11:38:17,592:INFO:Memory: svmem(total=34138931200, available=19714822144, percent=42.3, used=14424109056, free=19714822144)
+2026-04-02 11:38:17,592:INFO:Physical Core: 14
+2026-04-02 11:38:17,592:INFO:Logical Core: 20
+2026-04-02 11:38:17,592:INFO:Checking libraries
+2026-04-02 11:38:17,592:INFO:System:
+2026-04-02 11:38:17,592:INFO:    python: 3.10.18 | packaged by Anaconda, Inc. | (main, Jun  5 2025, 13:08:55) [MSC v.1929 64 bit (AMD64)]
+2026-04-02 11:38:17,592:INFO:executable: C:\Users\RXH2025\.conda\envs\huggingface-gpu\python.exe
+2026-04-02 11:38:17,592:INFO:   machine: Windows-10-10.0.26200-SP0
+2026-04-02 11:38:17,592:INFO:PyCaret required dependencies:
+2026-04-02 11:38:17,635:INFO:                 pip: 25.1
+2026-04-02 11:38:17,635:INFO:          setuptools: 78.1.1
+2026-04-02 11:38:17,635:INFO:             pycaret: 3.3.2
+2026-04-02 11:38:17,635:INFO:             IPython: 8.37.0
+2026-04-02 11:38:17,635:INFO:          ipywidgets: 8.1.7
+2026-04-02 11:38:17,635:INFO:                tqdm: 4.67.1
+2026-04-02 11:38:17,635:INFO:               numpy: 1.26.4
+2026-04-02 11:38:17,635:INFO:              pandas: 2.1.4
+2026-04-02 11:38:17,635:INFO:              jinja2: 3.1.6
+2026-04-02 11:38:17,635:INFO:               scipy: 1.11.4
+2026-04-02 11:38:17,635:INFO:              joblib: 1.3.2
+2026-04-02 11:38:17,635:INFO:             sklearn: 1.4.2
+2026-04-02 11:38:17,635:INFO:                pyod: 2.0.6
+2026-04-02 11:38:17,635:INFO:            imblearn: 0.14.1
+2026-04-02 11:38:17,635:INFO:   category_encoders: 2.7.0
+2026-04-02 11:38:17,635:INFO:            lightgbm: 4.6.0
+2026-04-02 11:38:17,635:INFO:               numba: 0.62.1
+2026-04-02 11:38:17,635:INFO:            requests: 2.32.5
+2026-04-02 11:38:17,635:INFO:          matplotlib: 3.7.5
+2026-04-02 11:38:17,635:INFO:          scikitplot: 0.3.7
+2026-04-02 11:38:17,635:INFO:         yellowbrick: 1.5
+2026-04-02 11:38:17,635:INFO:              plotly: 6.5.1
+2026-04-02 11:38:17,635:INFO:    plotly-resampler: Not installed
+2026-04-02 11:38:17,635:INFO:             kaleido: 1.2.0
+2026-04-02 11:38:17,635:INFO:           schemdraw: 0.15
+2026-04-02 11:38:17,635:INFO:         statsmodels: 0.14.6
+2026-04-02 11:38:17,635:INFO:              sktime: 0.26.0
+2026-04-02 11:38:17,635:INFO:               tbats: 1.1.3
+2026-04-02 11:38:17,635:INFO:            pmdarima: 2.0.4
+2026-04-02 11:38:17,635:INFO:              psutil: 7.0.0
+2026-04-02 11:38:17,635:INFO:          markupsafe: 2.1.5
+2026-04-02 11:38:17,635:INFO:             pickle5: Not installed
+2026-04-02 11:38:17,635:INFO:         cloudpickle: 3.1.1
+2026-04-02 11:38:17,635:INFO:         deprecation: 2.1.0
+2026-04-02 11:38:17,635:INFO:              xxhash: 3.5.0
+2026-04-02 11:38:17,636:INFO:           wurlitzer: Not installed
+2026-04-02 11:38:17,636:INFO:PyCaret optional dependencies:
+2026-04-02 11:38:21,100:INFO:                shap: Not installed
+2026-04-02 11:38:21,100:INFO:           interpret: Not installed
+2026-04-02 11:38:21,100:INFO:                umap: Not installed
+2026-04-02 11:38:21,100:INFO:     ydata_profiling: Not installed
+2026-04-02 11:38:21,100:INFO:  explainerdashboard: Not installed
+2026-04-02 11:38:21,100:INFO:             autoviz: Not installed
+2026-04-02 11:38:21,100:INFO:           fairlearn: Not installed
+2026-04-02 11:38:21,100:INFO:          deepchecks: Not installed
+2026-04-02 11:38:21,100:INFO:             xgboost: 3.1.2
+2026-04-02 11:38:21,100:INFO:            catboost: Not installed
+2026-04-02 11:38:21,100:INFO:              kmodes: Not installed
+2026-04-02 11:38:21,100:INFO:             mlxtend: Not installed
+2026-04-02 11:38:21,100:INFO:       statsforecast: Not installed
+2026-04-02 11:38:21,100:INFO:        tune_sklearn: Not installed
+2026-04-02 11:38:21,100:INFO:                 ray: Not installed
+2026-04-02 11:38:21,100:INFO:            hyperopt: Not installed
+2026-04-02 11:38:21,100:INFO:              optuna: Not installed
+2026-04-02 11:38:21,100:INFO:               skopt: Not installed
+2026-04-02 11:38:21,100:INFO:              mlflow: Not installed
+2026-04-02 11:38:21,100:INFO:              gradio: 5.45.0
+2026-04-02 11:38:21,101:INFO:             fastapi: 0.121.2
+2026-04-02 11:38:21,101:INFO:             uvicorn: 0.38.0
+2026-04-02 11:38:21,101:INFO:              m2cgen: Not installed
+2026-04-02 11:38:21,101:INFO:           evidently: Not installed
+2026-04-02 11:38:21,101:INFO:               fugue: Not installed
+2026-04-02 11:38:21,101:INFO:           streamlit: Not installed
+2026-04-02 11:38:21,101:INFO:             prophet: Not installed
+2026-04-02 11:38:21,101:INFO:None
+2026-04-02 11:38:21,101:INFO:Set up data.
+2026-04-02 11:38:21,169:INFO:Set up index.
+2026-04-02 11:38:21,169:INFO:Assigning column types.
+2026-04-02 11:38:21,171:INFO:Engine successfully changes for model 'kmeans' to 'sklearn'.
+2026-04-02 11:38:21,333:INFO:Engine successfully changes for model 'dbscan' to 'sklearn'.
+2026-04-02 11:38:21,334:INFO:Preparing preprocessing pipeline...
+2026-04-02 11:38:21,334:INFO:Set up simple imputation.
+2026-04-02 11:38:21,343:INFO:Finished creating preprocessing pipeline.
+2026-04-02 11:38:21,347:INFO:Pipeline: Pipeline(memory=FastMemory(location=C:\Users\RXH2025\AppData\Local\Temp\joblib),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['z_cost', 'z_mean', 'z_std',
+                                             'z_cost_roll_mean_14',
+                                             'z_cost_roll_std_14',
+                                             'z_mean_roll_mean_14',
+                                             'z_mean_roll_std_14',
+                                             'z_std_roll_mean_14',
+                                             'z_std_roll_std_14'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent')))])
+2026-04-02 11:38:21,347:INFO:Creating final display dataframe.
+2026-04-02 11:38:21,358:INFO:Setup _display_container:                Description                 Value
+0               Session id                    42
+1      Original data shape              (407, 9)
+2   Transformed data shape              (407, 9)
+3         Numeric features                     9
+4               Preprocess                  True
+5          Imputation type                simple
+6       Numeric imputation                  mean
+7   Categorical imputation                  mode
+8                 CPU Jobs                    -1
+9                  Use GPU                 False
+10          Log Experiment                 False
+11         Experiment Name  anomaly-default-name
+12                     USI                  ef34
+2026-04-02 11:38:21,361:INFO:setup() successfully completed in 3.79s...............
+2026-04-02 11:38:21,361:INFO:Initializing create_model()
+2026-04-02 11:38:21,361:INFO:create_model(self=<pycaret.anomaly.oop.AnomalyExperiment object at 0x000002D831076D70>, estimator=iforest, num_clusters=4, fraction=0.04, ground_truth=None, round=4, fit_kwargs=None, experiment_custom_tags=None, verbose=True, system=True, add_to_model_list=True, raise_num_clusters=False, display=None, kwargs={})
+2026-04-02 11:38:21,361:INFO:Checking exceptions
+2026-04-02 11:38:21,370:INFO:Importing untrained model
+2026-04-02 11:38:21,371:INFO:Isolation Forest Imported successfully
+2026-04-02 11:38:21,371:INFO:Fitting Model
+2026-04-02 11:38:21,509:INFO:IForest(behaviour='new', bootstrap=False, contamination=0.04,
+    max_features=1.0, max_samples='auto', n_estimators=100, n_jobs=-1,
+    random_state=42, verbose=0)
+2026-04-02 11:38:21,509:INFO:create_models() successfully completed......................................
+2026-04-02 11:38:21,509:INFO:Uploading results into container
+2026-04-02 11:38:21,509:INFO:Uploading model into container now
+2026-04-02 11:38:21,509:INFO:_master_model_container: 1
+2026-04-02 11:38:21,509:INFO:_display_container: 1
+2026-04-02 11:38:21,510:INFO:IForest(behaviour='new', bootstrap=False, contamination=0.04,
+    max_features=1.0, max_samples='auto', n_estimators=100, n_jobs=-1,
+    random_state=42, verbose=0)
+2026-04-02 11:38:21,510:INFO:create_model() successfully completed......................................
+2026-04-02 11:38:21,593:INFO:Initializing save_model()
+2026-04-02 11:38:21,593:INFO:save_model(model=IForest(behaviour='new', bootstrap=False, contamination=0.04,
+    max_features=1.0, max_samples='auto', n_estimators=100, n_jobs=-1,
+    random_state=42, verbose=0), model_name=D:\cursor_projects\smart_manufact\ai-manufacturing-agents\models\production_iforest, prep_pipe_=Pipeline(memory=FastMemory(location=C:\Users\RXH2025\AppData\Local\Temp\joblib),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['z_cost', 'z_mean', 'z_std',
+                                             'z_cost_roll_mean_14',
+                                             'z_cost_roll_std_14',
+                                             'z_mean_roll_mean_14',
+                                             'z_mean_roll_std_14',
+                                             'z_std_roll_mean_14',
+                                             'z_std_roll_std_14'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent')))]), verbose=False, use_case=MLUsecase.ANOMALY, kwargs={})
+2026-04-02 11:38:21,593:INFO:Adding model into prep_pipe
+2026-04-02 11:38:21,621:INFO:D:\cursor_projects\smart_manufact\ai-manufacturing-agents\models\production_iforest.pkl saved in current working directory
+2026-04-02 11:38:21,623:INFO:Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['z_cost', 'z_mean', 'z_std',
+                                             'z_cost_roll_mean_14',
+                                             'z_cost_roll_std_14',
+                                             'z_mean_roll_mean_14',
+                                             'z_mean_roll_std_14',
+                                             'z_std_roll_mean_14',
+                                             'z_std_roll_std_14'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 IForest(behaviour='new', contamination=0.04, n_jobs=-1, random_state=42))])
+2026-04-02 11:38:21,623:INFO:save_model() successfully completed......................................
+2026-04-02 11:38:21,698:INFO:Initializing predict_model()
+2026-04-02 11:38:21,698:INFO:predict_model(self=<pycaret.anomaly.oop.AnomalyExperiment object at 0x000002D831076D70>, estimator=IForest(behaviour='new', bootstrap=False, contamination=0.04,
+    max_features=1.0, max_samples='auto', n_estimators=100, n_jobs=-1,
+    random_state=42, verbose=0), ml_usecase=None)
+2026-04-02 11:38:21,704:WARNING:C:\Users\RXH2025\.conda\envs\huggingface-gpu\lib\site-packages\sklearn\base.py:486: UserWarning: X has feature names, but IsolationForest was fitted without feature names
+  warnings.warn(
+
+2026-04-02 11:38:21,705:WARNING:C:\Users\RXH2025\.conda\envs\huggingface-gpu\lib\site-packages\sklearn\base.py:486: UserWarning: X has feature names, but IsolationForest was fitted without feature names
+  warnings.warn(
+
+2026-04-02 11:38:38,001:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 11:38:38,001:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 11:38:38,001:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 11:38:38,001:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 11:38:38,914:INFO:Initializing load_model()
+2026-04-02 11:38:38,914:INFO:load_model(model_name=D:\cursor_projects\smart_manufact\ai-manufacturing-agents\models\production_iforest, platform=None, authentication=None, verbose=True)
+2026-04-02 11:38:39,153:INFO:Initializing predict_model()
+2026-04-02 11:38:39,153:INFO:predict_model(self=<pycaret.anomaly.oop.AnomalyExperiment object at 0x00000287FFE78E20>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['z_cost', 'z_mean', 'z_std',
+                                             'z_cost_roll_mean_14',
+                                             'z_cost_roll_std_14',
+                                             'z_mean_roll_mean_14',
+                                             'z_mean_roll_std_14',
+                                             'z_std_roll_mean_14',
+                                             'z_std_roll_std_14'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 IForest(behaviour='new', contamination=0.04, n_jobs=-1, random_state=42))]), ml_usecase=None)
+2026-04-02 11:38:39,153:INFO:Set up data.
+2026-04-02 11:38:39,157:WARNING:C:\Users\RXH2025\.conda\envs\huggingface-gpu\lib\site-packages\sklearn\base.py:486: UserWarning: X has feature names, but IsolationForest was fitted without feature names
+  warnings.warn(
+
+2026-04-02 11:38:39,160:WARNING:C:\Users\RXH2025\.conda\envs\huggingface-gpu\lib\site-packages\sklearn\base.py:486: UserWarning: X has feature names, but IsolationForest was fitted without feature names
+  warnings.warn(
+
+2026-04-02 11:41:53,216:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 11:41:53,216:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 11:41:53,216:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 11:41:53,216:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 11:41:54,117:INFO:PyCaret AnomalyExperiment
+2026-04-02 11:41:54,117:INFO:Logging name: anomaly-default-name
+2026-04-02 11:41:54,117:INFO:ML Usecase: MLUsecase.ANOMALY
+2026-04-02 11:41:54,117:INFO:version 3.3.2
+2026-04-02 11:41:54,117:INFO:Initializing setup()
+2026-04-02 11:41:54,117:INFO:self.USI: ac29
+2026-04-02 11:41:54,117:INFO:self._variable_keys: {'gpu_n_jobs_param', 'gpu_param', 'USI', 'pipeline', 'logging_param', 'X', 'n_jobs_param', 'exp_id', 'data', 'html_param', '_available_plots', 'seed', 'log_plots_param', '_ml_usecase', 'exp_name_log', 'idx', 'memory'}
+2026-04-02 11:41:54,117:INFO:Checking environment
+2026-04-02 11:41:54,117:INFO:python_version: 3.10.18
+2026-04-02 11:41:54,117:INFO:python_build: ('main', 'Jun  5 2025 13:08:55')
+2026-04-02 11:41:54,117:INFO:machine: AMD64
+2026-04-02 11:41:54,137:INFO:platform: Windows-10-10.0.26200-SP0
+2026-04-02 11:41:54,137:INFO:Memory: svmem(total=34138931200, available=19342295040, percent=43.3, used=14796636160, free=19342295040)
+2026-04-02 11:41:54,137:INFO:Physical Core: 14
+2026-04-02 11:41:54,137:INFO:Logical Core: 20
+2026-04-02 11:41:54,137:INFO:Checking libraries
+2026-04-02 11:41:54,137:INFO:System:
+2026-04-02 11:41:54,137:INFO:    python: 3.10.18 | packaged by Anaconda, Inc. | (main, Jun  5 2025, 13:08:55) [MSC v.1929 64 bit (AMD64)]
+2026-04-02 11:41:54,137:INFO:executable: C:\Users\RXH2025\.conda\envs\huggingface-gpu\python.exe
+2026-04-02 11:41:54,137:INFO:   machine: Windows-10-10.0.26200-SP0
+2026-04-02 11:41:54,137:INFO:PyCaret required dependencies:
+2026-04-02 11:41:54,180:INFO:                 pip: 25.1
+2026-04-02 11:41:54,180:INFO:          setuptools: 78.1.1
+2026-04-02 11:41:54,180:INFO:             pycaret: 3.3.2
+2026-04-02 11:41:54,180:INFO:             IPython: 8.37.0
+2026-04-02 11:41:54,180:INFO:          ipywidgets: 8.1.7
+2026-04-02 11:41:54,180:INFO:                tqdm: 4.67.1
+2026-04-02 11:41:54,180:INFO:               numpy: 1.26.4
+2026-04-02 11:41:54,180:INFO:              pandas: 2.1.4
+2026-04-02 11:41:54,180:INFO:              jinja2: 3.1.6
+2026-04-02 11:41:54,180:INFO:               scipy: 1.11.4
+2026-04-02 11:41:54,180:INFO:              joblib: 1.3.2
+2026-04-02 11:41:54,180:INFO:             sklearn: 1.4.2
+2026-04-02 11:41:54,180:INFO:                pyod: 2.0.6
+2026-04-02 11:41:54,180:INFO:            imblearn: 0.14.1
+2026-04-02 11:41:54,180:INFO:   category_encoders: 2.7.0
+2026-04-02 11:41:54,180:INFO:            lightgbm: 4.6.0
+2026-04-02 11:41:54,180:INFO:               numba: 0.62.1
+2026-04-02 11:41:54,180:INFO:            requests: 2.32.5
+2026-04-02 11:41:54,180:INFO:          matplotlib: 3.7.5
+2026-04-02 11:41:54,180:INFO:          scikitplot: 0.3.7
+2026-04-02 11:41:54,180:INFO:         yellowbrick: 1.5
+2026-04-02 11:41:54,180:INFO:              plotly: 6.5.1
+2026-04-02 11:41:54,180:INFO:    plotly-resampler: Not installed
+2026-04-02 11:41:54,180:INFO:             kaleido: 1.2.0
+2026-04-02 11:41:54,180:INFO:           schemdraw: 0.15
+2026-04-02 11:41:54,180:INFO:         statsmodels: 0.14.6
+2026-04-02 11:41:54,180:INFO:              sktime: 0.26.0
+2026-04-02 11:41:54,180:INFO:               tbats: 1.1.3
+2026-04-02 11:41:54,180:INFO:            pmdarima: 2.0.4
+2026-04-02 11:41:54,180:INFO:              psutil: 7.0.0
+2026-04-02 11:41:54,180:INFO:          markupsafe: 2.1.5
+2026-04-02 11:41:54,180:INFO:             pickle5: Not installed
+2026-04-02 11:41:54,180:INFO:         cloudpickle: 3.1.1
+2026-04-02 11:41:54,180:INFO:         deprecation: 2.1.0
+2026-04-02 11:41:54,180:INFO:              xxhash: 3.5.0
+2026-04-02 11:41:54,180:INFO:           wurlitzer: Not installed
+2026-04-02 11:41:54,180:INFO:PyCaret optional dependencies:
+2026-04-02 11:41:57,651:INFO:                shap: Not installed
+2026-04-02 11:41:57,651:INFO:           interpret: Not installed
+2026-04-02 11:41:57,651:INFO:                umap: Not installed
+2026-04-02 11:41:57,651:INFO:     ydata_profiling: Not installed
+2026-04-02 11:41:57,651:INFO:  explainerdashboard: Not installed
+2026-04-02 11:41:57,651:INFO:             autoviz: Not installed
+2026-04-02 11:41:57,651:INFO:           fairlearn: Not installed
+2026-04-02 11:41:57,651:INFO:          deepchecks: Not installed
+2026-04-02 11:41:57,651:INFO:             xgboost: 3.1.2
+2026-04-02 11:41:57,651:INFO:            catboost: Not installed
+2026-04-02 11:41:57,651:INFO:              kmodes: Not installed
+2026-04-02 11:41:57,651:INFO:             mlxtend: Not installed
+2026-04-02 11:41:57,651:INFO:       statsforecast: Not installed
+2026-04-02 11:41:57,651:INFO:        tune_sklearn: Not installed
+2026-04-02 11:41:57,651:INFO:                 ray: Not installed
+2026-04-02 11:41:57,652:INFO:            hyperopt: Not installed
+2026-04-02 11:41:57,652:INFO:              optuna: Not installed
+2026-04-02 11:41:57,652:INFO:               skopt: Not installed
+2026-04-02 11:41:57,652:INFO:              mlflow: Not installed
+2026-04-02 11:41:57,652:INFO:              gradio: 5.45.0
+2026-04-02 11:41:57,652:INFO:             fastapi: 0.121.2
+2026-04-02 11:41:57,652:INFO:             uvicorn: 0.38.0
+2026-04-02 11:41:57,652:INFO:              m2cgen: Not installed
+2026-04-02 11:41:57,652:INFO:           evidently: Not installed
+2026-04-02 11:41:57,652:INFO:               fugue: Not installed
+2026-04-02 11:41:57,652:INFO:           streamlit: Not installed
+2026-04-02 11:41:57,652:INFO:             prophet: Not installed
+2026-04-02 11:41:57,652:INFO:None
+2026-04-02 11:41:57,652:INFO:Set up data.
+2026-04-02 11:41:57,719:INFO:Set up index.
+2026-04-02 11:41:57,719:INFO:Assigning column types.
+2026-04-02 11:41:57,721:INFO:Engine successfully changes for model 'kmeans' to 'sklearn'.
+2026-04-02 11:41:57,872:INFO:Engine successfully changes for model 'dbscan' to 'sklearn'.
+2026-04-02 11:41:57,873:INFO:Preparing preprocessing pipeline...
+2026-04-02 11:41:57,873:INFO:Set up simple imputation.
+2026-04-02 11:41:57,882:INFO:Finished creating preprocessing pipeline.
+2026-04-02 11:41:57,884:INFO:Pipeline: Pipeline(memory=FastMemory(location=C:\Users\RXH2025\AppData\Local\Temp\joblib),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['z_cost', 'z_mean', 'z_std',
+                                             'z_cost_roll_mean_14',
+                                             'z_cost_roll_std_14',
+                                             'z_mean_roll_mean_14',
+                                             'z_mean_roll_std_14',
+                                             'z_std_roll_mean_14',
+                                             'z_std_roll_std_14'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent')))])
+2026-04-02 11:41:57,884:INFO:Creating final display dataframe.
+2026-04-02 11:41:57,895:INFO:Setup _display_container:                Description                 Value
+0               Session id                    42
+1      Original data shape              (407, 9)
+2   Transformed data shape              (407, 9)
+3         Numeric features                     9
+4               Preprocess                  True
+5          Imputation type                simple
+6       Numeric imputation                  mean
+7   Categorical imputation                  mode
+8                 CPU Jobs                    -1
+9                  Use GPU                 False
+10          Log Experiment                 False
+11         Experiment Name  anomaly-default-name
+12                     USI                  ac29
+2026-04-02 11:41:57,899:INFO:setup() successfully completed in 3.78s...............
+2026-04-02 11:41:57,899:INFO:Initializing create_model()
+2026-04-02 11:41:57,899:INFO:create_model(self=<pycaret.anomaly.oop.AnomalyExperiment object at 0x000001D636226D70>, estimator=iforest, num_clusters=4, fraction=0.04, ground_truth=None, round=4, fit_kwargs=None, experiment_custom_tags=None, verbose=True, system=True, add_to_model_list=True, raise_num_clusters=False, display=None, kwargs={})
+2026-04-02 11:41:57,899:INFO:Checking exceptions
+2026-04-02 11:41:57,907:INFO:Importing untrained model
+2026-04-02 11:41:57,908:INFO:Isolation Forest Imported successfully
+2026-04-02 11:41:57,908:INFO:Fitting Model
+2026-04-02 11:41:58,027:INFO:IForest(behaviour='new', bootstrap=False, contamination=0.04,
+    max_features=1.0, max_samples='auto', n_estimators=100, n_jobs=-1,
+    random_state=42, verbose=0)
+2026-04-02 11:41:58,027:INFO:create_models() successfully completed......................................
+2026-04-02 11:41:58,028:INFO:Uploading results into container
+2026-04-02 11:41:58,028:INFO:Uploading model into container now
+2026-04-02 11:41:58,028:INFO:_master_model_container: 1
+2026-04-02 11:41:58,028:INFO:_display_container: 1
+2026-04-02 11:41:58,028:INFO:IForest(behaviour='new', bootstrap=False, contamination=0.04,
+    max_features=1.0, max_samples='auto', n_estimators=100, n_jobs=-1,
+    random_state=42, verbose=0)
+2026-04-02 11:41:58,028:INFO:create_model() successfully completed......................................
+2026-04-02 11:41:58,107:INFO:Initializing save_model()
+2026-04-02 11:41:58,107:INFO:save_model(model=IForest(behaviour='new', bootstrap=False, contamination=0.04,
+    max_features=1.0, max_samples='auto', n_estimators=100, n_jobs=-1,
+    random_state=42, verbose=0), model_name=D:\cursor_projects\smart_manufact\ai-manufacturing-agents\models\production_iforest, prep_pipe_=Pipeline(memory=FastMemory(location=C:\Users\RXH2025\AppData\Local\Temp\joblib),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['z_cost', 'z_mean', 'z_std',
+                                             'z_cost_roll_mean_14',
+                                             'z_cost_roll_std_14',
+                                             'z_mean_roll_mean_14',
+                                             'z_mean_roll_std_14',
+                                             'z_std_roll_mean_14',
+                                             'z_std_roll_std_14'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent')))]), verbose=False, use_case=MLUsecase.ANOMALY, kwargs={})
+2026-04-02 11:41:58,107:INFO:Adding model into prep_pipe
+2026-04-02 11:41:58,134:INFO:D:\cursor_projects\smart_manufact\ai-manufacturing-agents\models\production_iforest.pkl saved in current working directory
+2026-04-02 11:41:58,137:INFO:Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['z_cost', 'z_mean', 'z_std',
+                                             'z_cost_roll_mean_14',
+                                             'z_cost_roll_std_14',
+                                             'z_mean_roll_mean_14',
+                                             'z_mean_roll_std_14',
+                                             'z_std_roll_mean_14',
+                                             'z_std_roll_std_14'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 IForest(behaviour='new', contamination=0.04, n_jobs=-1, random_state=42))])
+2026-04-02 11:41:58,137:INFO:save_model() successfully completed......................................
+2026-04-02 11:41:58,212:INFO:Initializing predict_model()
+2026-04-02 11:41:58,212:INFO:predict_model(self=<pycaret.anomaly.oop.AnomalyExperiment object at 0x000001D636226D70>, estimator=IForest(behaviour='new', bootstrap=False, contamination=0.04,
+    max_features=1.0, max_samples='auto', n_estimators=100, n_jobs=-1,
+    random_state=42, verbose=0), ml_usecase=None)
+2026-04-02 11:41:58,218:WARNING:C:\Users\RXH2025\.conda\envs\huggingface-gpu\lib\site-packages\sklearn\base.py:486: UserWarning: X has feature names, but IsolationForest was fitted without feature names
+  warnings.warn(
+
+2026-04-02 11:41:58,220:WARNING:C:\Users\RXH2025\.conda\envs\huggingface-gpu\lib\site-packages\sklearn\base.py:486: UserWarning: X has feature names, but IsolationForest was fitted without feature names
+  warnings.warn(
+
+2026-04-02 11:42:25,457:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 11:42:25,457:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 11:42:25,457:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 11:42:25,457:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 11:42:26,365:INFO:Initializing load_model()
+2026-04-02 11:42:26,365:INFO:load_model(model_name=D:\cursor_projects\smart_manufact\ai-manufacturing-agents\models\production_iforest, platform=None, authentication=None, verbose=True)
+2026-04-02 11:42:26,602:INFO:Initializing predict_model()
+2026-04-02 11:42:26,603:INFO:predict_model(self=<pycaret.anomaly.oop.AnomalyExperiment object at 0x0000023178628E20>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['z_cost', 'z_mean', 'z_std',
+                                             'z_cost_roll_mean_14',
+                                             'z_cost_roll_std_14',
+                                             'z_mean_roll_mean_14',
+                                             'z_mean_roll_std_14',
+                                             'z_std_roll_mean_14',
+                                             'z_std_roll_std_14'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 IForest(behaviour='new', contamination=0.04, n_jobs=-1, random_state=42))]), ml_usecase=None)
+2026-04-02 11:42:26,603:INFO:Set up data.
+2026-04-02 11:42:26,606:WARNING:C:\Users\RXH2025\.conda\envs\huggingface-gpu\lib\site-packages\sklearn\base.py:486: UserWarning: X has feature names, but IsolationForest was fitted without feature names
+  warnings.warn(
+
+2026-04-02 11:42:26,609:WARNING:C:\Users\RXH2025\.conda\envs\huggingface-gpu\lib\site-packages\sklearn\base.py:486: UserWarning: X has feature names, but IsolationForest was fitted without feature names
+  warnings.warn(
+
+2026-04-02 11:53:54,977:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 11:53:54,977:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 11:53:54,977:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 11:53:54,977:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 11:53:55,907:INFO:PyCaret AnomalyExperiment
+2026-04-02 11:53:55,907:INFO:Logging name: anomaly-default-name
+2026-04-02 11:53:55,907:INFO:ML Usecase: MLUsecase.ANOMALY
+2026-04-02 11:53:55,909:INFO:version 3.3.2
+2026-04-02 11:53:55,909:INFO:Initializing setup()
+2026-04-02 11:53:55,909:INFO:self.USI: f20d
+2026-04-02 11:53:55,909:INFO:self._variable_keys: {'logging_param', 'data', 'idx', 'seed', 'log_plots_param', 'X', 'USI', 'html_param', 'exp_id', '_ml_usecase', 'memory', 'gpu_param', 'n_jobs_param', 'pipeline', 'gpu_n_jobs_param', '_available_plots', 'exp_name_log'}
+2026-04-02 11:53:55,909:INFO:Checking environment
+2026-04-02 11:53:55,909:INFO:python_version: 3.10.18
+2026-04-02 11:53:55,909:INFO:python_build: ('main', 'Jun  5 2025 13:08:55')
+2026-04-02 11:53:55,909:INFO:machine: AMD64
+2026-04-02 11:53:55,930:INFO:platform: Windows-10-10.0.26200-SP0
+2026-04-02 11:53:55,930:INFO:Memory: svmem(total=34138931200, available=18902425600, percent=44.6, used=15236505600, free=18902425600)
+2026-04-02 11:53:55,930:INFO:Physical Core: 14
+2026-04-02 11:53:55,930:INFO:Logical Core: 20
+2026-04-02 11:53:55,930:INFO:Checking libraries
+2026-04-02 11:53:55,930:INFO:System:
+2026-04-02 11:53:55,930:INFO:    python: 3.10.18 | packaged by Anaconda, Inc. | (main, Jun  5 2025, 13:08:55) [MSC v.1929 64 bit (AMD64)]
+2026-04-02 11:53:55,930:INFO:executable: C:\Users\RXH2025\.conda\envs\huggingface-gpu\python.exe
+2026-04-02 11:53:55,930:INFO:   machine: Windows-10-10.0.26200-SP0
+2026-04-02 11:53:55,930:INFO:PyCaret required dependencies:
+2026-04-02 11:53:55,973:INFO:                 pip: 25.1
+2026-04-02 11:53:55,973:INFO:          setuptools: 78.1.1
+2026-04-02 11:53:55,973:INFO:             pycaret: 3.3.2
+2026-04-02 11:53:55,973:INFO:             IPython: 8.37.0
+2026-04-02 11:53:55,973:INFO:          ipywidgets: 8.1.7
+2026-04-02 11:53:55,973:INFO:                tqdm: 4.67.1
+2026-04-02 11:53:55,973:INFO:               numpy: 1.26.4
+2026-04-02 11:53:55,973:INFO:              pandas: 2.1.4
+2026-04-02 11:53:55,973:INFO:              jinja2: 3.1.6
+2026-04-02 11:53:55,973:INFO:               scipy: 1.11.4
+2026-04-02 11:53:55,973:INFO:              joblib: 1.3.2
+2026-04-02 11:53:55,973:INFO:             sklearn: 1.4.2
+2026-04-02 11:53:55,973:INFO:                pyod: 2.0.6
+2026-04-02 11:53:55,973:INFO:            imblearn: 0.14.1
+2026-04-02 11:53:55,973:INFO:   category_encoders: 2.7.0
+2026-04-02 11:53:55,973:INFO:            lightgbm: 4.6.0
+2026-04-02 11:53:55,973:INFO:               numba: 0.62.1
+2026-04-02 11:53:55,973:INFO:            requests: 2.32.5
+2026-04-02 11:53:55,973:INFO:          matplotlib: 3.7.5
+2026-04-02 11:53:55,973:INFO:          scikitplot: 0.3.7
+2026-04-02 11:53:55,973:INFO:         yellowbrick: 1.5
+2026-04-02 11:53:55,973:INFO:              plotly: 6.5.1
+2026-04-02 11:53:55,973:INFO:    plotly-resampler: Not installed
+2026-04-02 11:53:55,973:INFO:             kaleido: 1.2.0
+2026-04-02 11:53:55,973:INFO:           schemdraw: 0.15
+2026-04-02 11:53:55,973:INFO:         statsmodels: 0.14.6
+2026-04-02 11:53:55,973:INFO:              sktime: 0.26.0
+2026-04-02 11:53:55,973:INFO:               tbats: 1.1.3
+2026-04-02 11:53:55,973:INFO:            pmdarima: 2.0.4
+2026-04-02 11:53:55,973:INFO:              psutil: 7.0.0
+2026-04-02 11:53:55,973:INFO:          markupsafe: 2.1.5
+2026-04-02 11:53:55,973:INFO:             pickle5: Not installed
+2026-04-02 11:53:55,973:INFO:         cloudpickle: 3.1.1
+2026-04-02 11:53:55,973:INFO:         deprecation: 2.1.0
+2026-04-02 11:53:55,973:INFO:              xxhash: 3.5.0
+2026-04-02 11:53:55,973:INFO:           wurlitzer: Not installed
+2026-04-02 11:53:55,973:INFO:PyCaret optional dependencies:
+2026-04-02 11:53:59,439:INFO:                shap: Not installed
+2026-04-02 11:53:59,439:INFO:           interpret: Not installed
+2026-04-02 11:53:59,439:INFO:                umap: Not installed
+2026-04-02 11:53:59,439:INFO:     ydata_profiling: Not installed
+2026-04-02 11:53:59,439:INFO:  explainerdashboard: Not installed
+2026-04-02 11:53:59,439:INFO:             autoviz: Not installed
+2026-04-02 11:53:59,439:INFO:           fairlearn: Not installed
+2026-04-02 11:53:59,439:INFO:          deepchecks: Not installed
+2026-04-02 11:53:59,439:INFO:             xgboost: 3.1.2
+2026-04-02 11:53:59,439:INFO:            catboost: Not installed
+2026-04-02 11:53:59,439:INFO:              kmodes: Not installed
+2026-04-02 11:53:59,439:INFO:             mlxtend: Not installed
+2026-04-02 11:53:59,439:INFO:       statsforecast: Not installed
+2026-04-02 11:53:59,439:INFO:        tune_sklearn: Not installed
+2026-04-02 11:53:59,439:INFO:                 ray: Not installed
+2026-04-02 11:53:59,439:INFO:            hyperopt: Not installed
+2026-04-02 11:53:59,439:INFO:              optuna: Not installed
+2026-04-02 11:53:59,439:INFO:               skopt: Not installed
+2026-04-02 11:53:59,439:INFO:              mlflow: Not installed
+2026-04-02 11:53:59,439:INFO:              gradio: 5.45.0
+2026-04-02 11:53:59,440:INFO:             fastapi: 0.121.2
+2026-04-02 11:53:59,440:INFO:             uvicorn: 0.38.0
+2026-04-02 11:53:59,440:INFO:              m2cgen: Not installed
+2026-04-02 11:53:59,440:INFO:           evidently: Not installed
+2026-04-02 11:53:59,440:INFO:               fugue: Not installed
+2026-04-02 11:53:59,440:INFO:           streamlit: Not installed
+2026-04-02 11:53:59,440:INFO:             prophet: Not installed
+2026-04-02 11:53:59,440:INFO:None
+2026-04-02 11:53:59,440:INFO:Set up data.
+2026-04-02 11:53:59,514:INFO:Set up index.
+2026-04-02 11:53:59,514:INFO:Assigning column types.
+2026-04-02 11:53:59,515:INFO:Engine successfully changes for model 'kmeans' to 'sklearn'.
+2026-04-02 11:53:59,672:INFO:Engine successfully changes for model 'dbscan' to 'sklearn'.
+2026-04-02 11:53:59,674:INFO:Preparing preprocessing pipeline...
+2026-04-02 11:53:59,674:INFO:Set up simple imputation.
+2026-04-02 11:53:59,683:INFO:Finished creating preprocessing pipeline.
+2026-04-02 11:53:59,686:INFO:Pipeline: Pipeline(memory=FastMemory(location=C:\Users\RXH2025\AppData\Local\Temp\joblib),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['z_cost', 'z_mean', 'z_std',
+                                             'z_cost_roll_mean_14',
+                                             'z_cost_roll_std_14',
+                                             'z_mean_roll_mean_14',
+                                             'z_mean_roll_std_14',
+                                             'z_std_roll_mean_14',
+                                             'z_std_roll_std_14'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent')))])
+2026-04-02 11:53:59,686:INFO:Creating final display dataframe.
+2026-04-02 11:53:59,696:INFO:Setup _display_container:                Description                 Value
+0               Session id                    42
+1      Original data shape              (407, 9)
+2   Transformed data shape              (407, 9)
+3         Numeric features                     9
+4               Preprocess                  True
+5          Imputation type                simple
+6       Numeric imputation                  mean
+7   Categorical imputation                  mode
+8                 CPU Jobs                    -1
+9                  Use GPU                 False
+10          Log Experiment                 False
+11         Experiment Name  anomaly-default-name
+12                     USI                  f20d
+2026-04-02 11:53:59,699:INFO:setup() successfully completed in 3.79s...............
+2026-04-02 11:53:59,699:INFO:Initializing create_model()
+2026-04-02 11:53:59,699:INFO:create_model(self=<pycaret.anomaly.oop.AnomalyExperiment object at 0x000002AFCAE16D70>, estimator=iforest, num_clusters=4, fraction=0.04, ground_truth=None, round=4, fit_kwargs=None, experiment_custom_tags=None, verbose=True, system=True, add_to_model_list=True, raise_num_clusters=False, display=None, kwargs={})
+2026-04-02 11:53:59,699:INFO:Checking exceptions
+2026-04-02 11:53:59,709:INFO:Importing untrained model
+2026-04-02 11:53:59,709:INFO:Isolation Forest Imported successfully
+2026-04-02 11:53:59,710:INFO:Fitting Model
+2026-04-02 11:53:59,817:INFO:IForest(behaviour='new', bootstrap=False, contamination=0.04,
+    max_features=1.0, max_samples='auto', n_estimators=100, n_jobs=-1,
+    random_state=42, verbose=0)
+2026-04-02 11:53:59,817:INFO:create_models() successfully completed......................................
+2026-04-02 11:53:59,817:INFO:Uploading results into container
+2026-04-02 11:53:59,817:INFO:Uploading model into container now
+2026-04-02 11:53:59,817:INFO:_master_model_container: 1
+2026-04-02 11:53:59,817:INFO:_display_container: 1
+2026-04-02 11:53:59,817:INFO:IForest(behaviour='new', bootstrap=False, contamination=0.04,
+    max_features=1.0, max_samples='auto', n_estimators=100, n_jobs=-1,
+    random_state=42, verbose=0)
+2026-04-02 11:53:59,817:INFO:create_model() successfully completed......................................
+2026-04-02 11:53:59,896:INFO:Initializing save_model()
+2026-04-02 11:53:59,896:INFO:save_model(model=IForest(behaviour='new', bootstrap=False, contamination=0.04,
+    max_features=1.0, max_samples='auto', n_estimators=100, n_jobs=-1,
+    random_state=42, verbose=0), model_name=D:\cursor_projects\smart_manufact\ai-manufacturing-agents\models\production_iforest, prep_pipe_=Pipeline(memory=FastMemory(location=C:\Users\RXH2025\AppData\Local\Temp\joblib),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['z_cost', 'z_mean', 'z_std',
+                                             'z_cost_roll_mean_14',
+                                             'z_cost_roll_std_14',
+                                             'z_mean_roll_mean_14',
+                                             'z_mean_roll_std_14',
+                                             'z_std_roll_mean_14',
+                                             'z_std_roll_std_14'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent')))]), verbose=False, use_case=MLUsecase.ANOMALY, kwargs={})
+2026-04-02 11:53:59,896:INFO:Adding model into prep_pipe
+2026-04-02 11:53:59,924:INFO:D:\cursor_projects\smart_manufact\ai-manufacturing-agents\models\production_iforest.pkl saved in current working directory
+2026-04-02 11:53:59,928:INFO:Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['z_cost', 'z_mean', 'z_std',
+                                             'z_cost_roll_mean_14',
+                                             'z_cost_roll_std_14',
+                                             'z_mean_roll_mean_14',
+                                             'z_mean_roll_std_14',
+                                             'z_std_roll_mean_14',
+                                             'z_std_roll_std_14'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 IForest(behaviour='new', contamination=0.04, n_jobs=-1, random_state=42))])
+2026-04-02 11:53:59,928:INFO:save_model() successfully completed......................................
+2026-04-02 11:54:00,001:INFO:Initializing predict_model()
+2026-04-02 11:54:00,001:INFO:predict_model(self=<pycaret.anomaly.oop.AnomalyExperiment object at 0x000002AFCAE16D70>, estimator=IForest(behaviour='new', bootstrap=False, contamination=0.04,
+    max_features=1.0, max_samples='auto', n_estimators=100, n_jobs=-1,
+    random_state=42, verbose=0), ml_usecase=None)
+2026-04-02 11:54:00,006:WARNING:C:\Users\RXH2025\.conda\envs\huggingface-gpu\lib\site-packages\sklearn\base.py:486: UserWarning: X has feature names, but IsolationForest was fitted without feature names
+  warnings.warn(
+
+2026-04-02 11:54:00,008:WARNING:C:\Users\RXH2025\.conda\envs\huggingface-gpu\lib\site-packages\sklearn\base.py:486: UserWarning: X has feature names, but IsolationForest was fitted without feature names
+  warnings.warn(
+
+2026-04-02 11:54:14,310:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 11:54:14,310:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 11:54:14,310:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 11:54:14,310:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 11:54:15,280:INFO:Initializing load_model()
+2026-04-02 11:54:15,281:INFO:load_model(model_name=D:\cursor_projects\smart_manufact\ai-manufacturing-agents\models\production_iforest, platform=None, authentication=None, verbose=True)
+2026-04-02 11:54:15,526:INFO:Initializing predict_model()
+2026-04-02 11:54:15,526:INFO:predict_model(self=<pycaret.anomaly.oop.AnomalyExperiment object at 0x000001F583E18E20>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['z_cost', 'z_mean', 'z_std',
+                                             'z_cost_roll_mean_14',
+                                             'z_cost_roll_std_14',
+                                             'z_mean_roll_mean_14',
+                                             'z_mean_roll_std_14',
+                                             'z_std_roll_mean_14',
+                                             'z_std_roll_std_14'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 IForest(behaviour='new', contamination=0.04, n_jobs=-1, random_state=42))]), ml_usecase=None)
+2026-04-02 11:54:15,526:INFO:Set up data.
+2026-04-02 11:54:15,529:WARNING:C:\Users\RXH2025\.conda\envs\huggingface-gpu\lib\site-packages\sklearn\base.py:486: UserWarning: X has feature names, but IsolationForest was fitted without feature names
+  warnings.warn(
+
+2026-04-02 11:54:15,533:WARNING:C:\Users\RXH2025\.conda\envs\huggingface-gpu\lib\site-packages\sklearn\base.py:486: UserWarning: X has feature names, but IsolationForest was fitted without feature names
+  warnings.warn(
+

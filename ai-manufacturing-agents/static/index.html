@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>制造场景 AI Agents · Router 控制台</title>
+  <style>
+    :root {
+      --bg: #0f1419;
+      --panel: #1a2332;
+      --border: #2d3a4d;
+      --text: #e6edf3;
+      --muted: #8b9cb3;
+      --accent: #3d8bfd;
+      --router: #a371f7;
+      --active: #3fb950;
+      --arrow: #6e7681;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    .wrap {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 1.5rem 1rem 3rem;
+    }
+    h1 {
+      font-size: 1.35rem;
+      font-weight: 600;
+      margin: 0 0 0.25rem;
+      letter-spacing: 0.02em;
+    }
+    .sub {
+      color: var(--muted);
+      font-size: 0.875rem;
+      margin-bottom: 1.75rem;
+    }
+    .diagram {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem 1rem 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+    .flow-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.35rem;
+    }
+    .arrow {
+      color: var(--arrow);
+      font-size: 1.25rem;
+      line-height: 1;
+      user-select: none;
+    }
+    .box {
+      border-radius: 8px;
+      padding: 0.65rem 1rem;
+      text-align: center;
+      font-size: 0.9rem;
+      font-weight: 500;
+      border: 1px solid var(--border);
+      min-width: 160px;
+    }
+    .box.frontend {
+      background: linear-gradient(145deg, #21262d, #1a1f26);
+    }
+    .box.router {
+      background: rgba(163, 113, 247, 0.12);
+      border-color: rgba(163, 113, 247, 0.45);
+      color: #d4b8ff;
+    }
+    .box.agent {
+      background: #161b22;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+    .box.agent.active {
+      border-color: var(--active);
+      box-shadow: 0 0 0 1px var(--active), 0 0 16px rgba(63, 185, 80, 0.25);
+    }
+    .box.agent.dim {
+      opacity: 0.45;
+    }
+    .agents-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.5rem;
+      margin-top: 0.25rem;
+      width: 100%;
+    }
+    .agents-row .box.agent {
+      flex: 1 1 100px;
+      min-width: 92px;
+      max-width: 140px;
+      font-size: 0.8rem;
+      padding: 0.55rem 0.4rem;
+    }
+    .agent-id {
+      display: block;
+      font-size: 0.65rem;
+      color: var(--muted);
+      font-weight: 400;
+      margin-top: 0.2rem;
+    }
+    .panel {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1rem 1.1rem;
+    }
+    .panel h2 {
+      font-size: 0.95rem;
+      margin: 0 0 0.75rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    label {
+      display: block;
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 0.35rem;
+    }
+    textarea {
+      width: 100%;
+      min-height: 88px;
+      padding: 0.65rem 0.75rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #0d1117;
+      color: var(--text);
+      font-size: 0.9rem;
+      resize: vertical;
+      font-family: inherit;
+    }
+    textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+    .row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      align-items: flex-end;
+      margin-top: 0.75rem;
+    }
+    select, button {
+      font-size: 0.9rem;
+      border-radius: 8px;
+      font-family: inherit;
+    }
+    select {
+      padding: 0.5rem 0.65rem;
+      background: #0d1117;
+      color: var(--text);
+      border: 1px solid var(--border);
+      min-width: 160px;
+    }
+    button {
+      padding: 0.55rem 1.25rem;
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    button:hover { filter: brightness(1.08); }
+    button:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+    .out {
+      margin-top: 1rem;
+      padding: 0.85rem 1rem;
+      border-radius: 8px;
+      background: #0d1117;
+      border: 1px solid var(--border);
+      font-size: 0.875rem;
+      white-space: pre-wrap;
+      word-break: break-word;
+      min-height: 2rem;
+    }
+    .out .meta {
+      color: var(--muted);
+      font-size: 0.8rem;
+      margin-bottom: 0.5rem;
+    }
+    .err { color: #f85149; }
+    .hint {
+      font-size: 0.75rem;
+      color: var(--muted);
+      margin-top: 0.5rem;
+    }
+    .muted { color: var(--muted); }
+    code { font-size: 0.85em; background: #21262d; padding: 0.1em 0.35em; border-radius: 4px; }
+    @media (max-width: 640px) {
+      .agents-row .box.agent { max-width: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>制造场景 AI Agents</h1>
+    <p class="sub">前端 → Router → 五大业务 Agent；下方输入将调用 <code>POST /api/v1/chat</code> 自动或指定路由。</p>
+
+    <div class="diagram" id="diagram">
+      <div class="flow-col">
+        <div class="box frontend">前端（一个界面）</div>
+        <span class="arrow">↓</span>
+        <div class="box router">Agent Router（简单路由）</div>
+        <span class="arrow">↓</span>
+        <div class="agents-row" id="agentCards"></div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <h2>对话</h2>
+      <label for="msg">消息内容</label>
+      <textarea id="msg" placeholder="例如：试产流程怎么发起？ / 预测未来销量 / 消费5000元算什么客户…"></textarea>
+      <div class="row">
+        <div>
+          <label for="pick">指定 Agent（可选）</label>
+          <select id="pick">
+            <option value="">自动路由</option>
+          </select>
+        </div>
+        <button type="button" id="send">发送</button>
+      </div>
+      <p class="hint">自动路由按关键词打分；也可强制指定某一 Agent 调试。</p>
+      <div class="out" id="out"><span class="muted">响应将显示在这里。</span></div>
+    </div>
+  </div>
+
+  <script>
+    const API = ""; // 同域
+
+    const order = ["rd", "production", "supply", "sales", "customer"];
+    const labels = {
+      rd: "研发 Agent",
+      production: "生产 Agent",
+      supply: "供应链 Agent",
+      sales: "销售 Agent",
+      customer: "客服 Agent",
+    };
+
+    function renderCards(activeId) {
+      const host = document.getElementById("agentCards");
+      host.innerHTML = "";
+      order.forEach((id) => {
+        const el = document.createElement("div");
+        el.className = "box agent";
+        el.dataset.id = id;
+        if (activeId && activeId === id) el.classList.add("active");
+        else if (activeId) el.classList.add("dim");
+        el.innerHTML =
+          (labels[id] || id) + '<span class="agent-id">' + id + "</span>";
+        host.appendChild(el);
+      });
+    }
+
+    function fillSelect() {
+      const sel = document.getElementById("pick");
+      sel.innerHTML = "";
+      const auto = document.createElement("option");
+      auto.value = "";
+      auto.textContent = "自动路由";
+      sel.appendChild(auto);
+      order.forEach((id) => {
+        const o = document.createElement("option");
+        o.value = id;
+        o.textContent = (labels[id] || id) + " (" + id + ")";
+        sel.appendChild(o);
+      });
+    }
+
+    async function loadRouterInfo() {
+      try {
+        const r = await fetch(API + "/api/v1/router/info");
+        if (!r.ok) throw new Error("router/info " + r.status);
+        const j = await r.json();
+        if (j.order && j.order.length) {
+          order.length = 0;
+          order.push(...j.order);
+        }
+        if (j.labels_zh) {
+          Object.assign(labels, j.labels_zh);
+        }
+      } catch (e) {
+        console.warn("使用默认 Router 元数据", e);
+      }
+      fillSelect();
+      renderCards(null);
+    }
+
+    async function send() {
+      const msg = document.getElementById("msg").value.trim();
+      const pick = document.getElementById("pick").value;
+      const out = document.getElementById("out");
+      const btn = document.getElementById("send");
+      if (!msg) {
+        out.innerHTML = '<span class="err">请输入消息。</span>';
+        return;
+      }
+      btn.disabled = true;
+      out.innerHTML = "请求中…";
+      renderCards(null);
+      try {
+        const r = await fetch(API + "/api/v1/chat", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            message: msg,
+            agent: pick || null,
+          }),
+        });
+        const text = await r.text();
+        let data;
+        try {
+          data = JSON.parse(text);
+        } catch {
+          throw new Error(text || "无效 JSON");
+        }
+        if (!r.ok) throw new Error(data.detail || text || r.status);
+
+        const routed = data.routed_agent || data.agent || "";
+        renderCards(routed);
+
+        const summary = data.summary || "";
+        const answer = data.answer != null ? data.answer : "";
+        const main = answer || summary;
+        const detail = data.detail && Object.keys(data.detail).length
+          ? "\n\n【detail】\n" + JSON.stringify(data.detail, null, 2)
+          : "";
+
+        out.innerHTML =
+          '<div class="meta">路由至：<strong>' +
+          (labels[routed] || routed) +
+          "</strong> · <code>" +
+          routed +
+          "</code></div>" +
+          escapeHtml(main) +
+          escapeHtml(detail);
+      } catch (e) {
+        renderCards(null);
+        out.innerHTML = '<span class="err">' + escapeHtml(String(e.message || e)) + "</span>";
+      } finally {
+        btn.disabled = false;
+      }
+    }
+
+    function escapeHtml(s) {
+      const d = document.createElement("div");
+      d.textContent = s;
+      return d.innerHTML;
+    }
+
+    document.getElementById("send").addEventListener("click", send);
+    document.getElementById("msg").addEventListener("keydown", (e) => {
+      if (e.key === "Enter" && e.ctrlKey) send();
+    });
+
+    loadRouterInfo();
+  </script>
+</body>
+</html>

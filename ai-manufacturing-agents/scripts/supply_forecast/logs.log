@@ -1,0 +1,466 @@
+2026-04-02 14:40:47,535:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 14:40:47,535:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 14:40:47,535:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 14:40:47,536:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 14:40:47,686:INFO:PyCaret RegressionExperiment
+2026-04-02 14:40:47,686:INFO:Logging name: reg-default-name
+2026-04-02 14:40:47,686:INFO:ML Usecase: MLUsecase.REGRESSION
+2026-04-02 14:40:47,687:INFO:version 3.3.2
+2026-04-02 14:40:47,687:INFO:Initializing setup()
+2026-04-02 14:40:47,687:INFO:self.USI: 73b6
+2026-04-02 14:40:47,687:INFO:self._variable_keys: {'memory', 'gpu_n_jobs_param', 'X_train', 'html_param', 'X_test', 'target_param', 'exp_id', 'y', 'USI', 'data', '_available_plots', 'transform_target_param', 'X', 'exp_name_log', 'log_plots_param', 'pipeline', 'fold_groups_param', 'seed', 'y_test', 'fold_generator', '_ml_usecase', 'y_train', 'logging_param', 'fold_shuffle_param', 'idx', 'n_jobs_param', 'gpu_param'}
+2026-04-02 14:40:47,687:INFO:Checking environment
+2026-04-02 14:40:47,687:INFO:python_version: 3.10.18
+2026-04-02 14:40:47,687:INFO:python_build: ('main', 'Jun  5 2025 13:08:55')
+2026-04-02 14:40:47,687:INFO:machine: AMD64
+2026-04-02 14:40:47,707:INFO:platform: Windows-10-10.0.26200-SP0
+2026-04-02 14:40:47,707:INFO:Memory: svmem(total=34138931200, available=18620792832, percent=45.5, used=15518138368, free=18620792832)
+2026-04-02 14:40:47,707:INFO:Physical Core: 14
+2026-04-02 14:40:47,707:INFO:Logical Core: 20
+2026-04-02 14:40:47,707:INFO:Checking libraries
+2026-04-02 14:40:47,707:INFO:System:
+2026-04-02 14:40:47,707:INFO:    python: 3.10.18 | packaged by Anaconda, Inc. | (main, Jun  5 2025, 13:08:55) [MSC v.1929 64 bit (AMD64)]
+2026-04-02 14:40:47,707:INFO:executable: C:\Users\RXH2025\.conda\envs\huggingface-gpu\python.exe
+2026-04-02 14:40:47,707:INFO:   machine: Windows-10-10.0.26200-SP0
+2026-04-02 14:40:47,707:INFO:PyCaret required dependencies:
+2026-04-02 14:40:47,751:INFO:                 pip: 25.1
+2026-04-02 14:40:47,751:INFO:          setuptools: 78.1.1
+2026-04-02 14:40:47,751:INFO:             pycaret: 3.3.2
+2026-04-02 14:40:47,751:INFO:             IPython: 8.37.0
+2026-04-02 14:40:47,751:INFO:          ipywidgets: 8.1.7
+2026-04-02 14:40:47,751:INFO:                tqdm: 4.67.1
+2026-04-02 14:40:47,751:INFO:               numpy: 1.26.4
+2026-04-02 14:40:47,751:INFO:              pandas: 2.1.4
+2026-04-02 14:40:47,751:INFO:              jinja2: 3.1.6
+2026-04-02 14:40:47,751:INFO:               scipy: 1.11.4
+2026-04-02 14:40:47,751:INFO:              joblib: 1.3.2
+2026-04-02 14:40:47,751:INFO:             sklearn: 1.4.2
+2026-04-02 14:40:47,751:INFO:                pyod: 2.0.6
+2026-04-02 14:40:47,751:INFO:            imblearn: 0.14.1
+2026-04-02 14:40:47,751:INFO:   category_encoders: 2.7.0
+2026-04-02 14:40:47,751:INFO:            lightgbm: 4.6.0
+2026-04-02 14:40:47,751:INFO:               numba: 0.62.1
+2026-04-02 14:40:47,751:INFO:            requests: 2.32.5
+2026-04-02 14:40:47,751:INFO:          matplotlib: 3.7.5
+2026-04-02 14:40:47,751:INFO:          scikitplot: 0.3.7
+2026-04-02 14:40:47,751:INFO:         yellowbrick: 1.5
+2026-04-02 14:40:47,751:INFO:              plotly: 6.5.1
+2026-04-02 14:40:47,751:INFO:    plotly-resampler: Not installed
+2026-04-02 14:40:47,751:INFO:             kaleido: 1.2.0
+2026-04-02 14:40:47,751:INFO:           schemdraw: 0.15
+2026-04-02 14:40:47,751:INFO:         statsmodels: 0.14.6
+2026-04-02 14:40:47,751:INFO:              sktime: 0.26.0
+2026-04-02 14:40:47,751:INFO:               tbats: 1.1.3
+2026-04-02 14:40:47,752:INFO:            pmdarima: 2.0.4
+2026-04-02 14:40:47,752:INFO:              psutil: 7.0.0
+2026-04-02 14:40:47,752:INFO:          markupsafe: 2.1.5
+2026-04-02 14:40:47,752:INFO:             pickle5: Not installed
+2026-04-02 14:40:47,752:INFO:         cloudpickle: 3.1.1
+2026-04-02 14:40:47,752:INFO:         deprecation: 2.1.0
+2026-04-02 14:40:47,752:INFO:              xxhash: 3.5.0
+2026-04-02 14:40:47,752:INFO:           wurlitzer: Not installed
+2026-04-02 14:40:47,752:INFO:PyCaret optional dependencies:
+2026-04-02 14:40:51,309:INFO:                shap: Not installed
+2026-04-02 14:40:51,309:INFO:           interpret: Not installed
+2026-04-02 14:40:51,309:INFO:                umap: Not installed
+2026-04-02 14:40:51,309:INFO:     ydata_profiling: Not installed
+2026-04-02 14:40:51,309:INFO:  explainerdashboard: Not installed
+2026-04-02 14:40:51,309:INFO:             autoviz: Not installed
+2026-04-02 14:40:51,309:INFO:           fairlearn: Not installed
+2026-04-02 14:40:51,309:INFO:          deepchecks: Not installed
+2026-04-02 14:40:51,309:INFO:             xgboost: 3.1.2
+2026-04-02 14:40:51,309:INFO:            catboost: Not installed
+2026-04-02 14:40:51,309:INFO:              kmodes: Not installed
+2026-04-02 14:40:51,309:INFO:             mlxtend: Not installed
+2026-04-02 14:40:51,309:INFO:       statsforecast: Not installed
+2026-04-02 14:40:51,310:INFO:        tune_sklearn: Not installed
+2026-04-02 14:40:51,310:INFO:                 ray: Not installed
+2026-04-02 14:40:51,310:INFO:            hyperopt: Not installed
+2026-04-02 14:40:51,310:INFO:              optuna: Not installed
+2026-04-02 14:40:51,310:INFO:               skopt: Not installed
+2026-04-02 14:40:51,310:INFO:              mlflow: Not installed
+2026-04-02 14:40:51,310:INFO:              gradio: 5.45.0
+2026-04-02 14:40:51,310:INFO:             fastapi: 0.121.2
+2026-04-02 14:40:51,310:INFO:             uvicorn: 0.38.0
+2026-04-02 14:40:51,310:INFO:              m2cgen: Not installed
+2026-04-02 14:40:51,310:INFO:           evidently: Not installed
+2026-04-02 14:40:51,310:INFO:               fugue: Not installed
+2026-04-02 14:40:51,310:INFO:           streamlit: Not installed
+2026-04-02 14:40:51,310:INFO:             prophet: Not installed
+2026-04-02 14:40:51,310:INFO:None
+2026-04-02 14:40:51,310:INFO:Set up data.
+2026-04-02 14:40:51,313:INFO:Set up folding strategy.
+2026-04-02 14:40:51,313:INFO:Set up train/test split.
+2026-04-02 14:40:51,316:INFO:Set up index.
+2026-04-02 14:40:51,316:INFO:Assigning column types.
+2026-04-02 14:40:51,319:INFO:Engine successfully changes for model 'lr' to 'sklearn'.
+2026-04-02 14:40:51,319:INFO:Engine for model 'lasso' has not been set explicitly, hence returning None.
+2026-04-02 14:40:51,321:INFO:Engine for model 'ridge' has not been set explicitly, hence returning None.
+2026-04-02 14:40:51,323:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2026-04-02 14:40:51,353:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-04-02 14:40:51,374:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-04-02 14:40:51,375:INFO:Soft dependency imported: xgboost: 3.1.2
+2026-04-02 14:40:51,376:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-04-02 14:40:51,376:INFO:Engine for model 'lasso' has not been set explicitly, hence returning None.
+2026-04-02 14:40:51,378:INFO:Engine for model 'ridge' has not been set explicitly, hence returning None.
+2026-04-02 14:40:51,381:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2026-04-02 14:40:51,407:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-04-02 14:40:51,428:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-04-02 14:40:51,428:INFO:Soft dependency imported: xgboost: 3.1.2
+2026-04-02 14:40:51,429:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-04-02 14:40:51,429:INFO:Engine successfully changes for model 'lasso' to 'sklearn'.
+2026-04-02 14:40:51,432:INFO:Engine for model 'ridge' has not been set explicitly, hence returning None.
+2026-04-02 14:40:51,434:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2026-04-02 14:40:51,461:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-04-02 14:40:51,481:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-04-02 14:40:51,482:INFO:Soft dependency imported: xgboost: 3.1.2
+2026-04-02 14:40:51,483:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-04-02 14:40:51,485:INFO:Engine for model 'ridge' has not been set explicitly, hence returning None.
+2026-04-02 14:40:51,488:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2026-04-02 14:40:51,514:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-04-02 14:40:51,535:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-04-02 14:40:51,535:INFO:Soft dependency imported: xgboost: 3.1.2
+2026-04-02 14:40:51,536:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-04-02 14:40:51,536:INFO:Engine successfully changes for model 'ridge' to 'sklearn'.
+2026-04-02 14:40:51,541:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2026-04-02 14:40:51,569:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-04-02 14:40:51,589:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-04-02 14:40:51,591:INFO:Soft dependency imported: xgboost: 3.1.2
+2026-04-02 14:40:51,592:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-04-02 14:40:51,595:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2026-04-02 14:40:51,623:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-04-02 14:40:51,644:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-04-02 14:40:51,644:INFO:Soft dependency imported: xgboost: 3.1.2
+2026-04-02 14:40:51,646:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-04-02 14:40:51,646:INFO:Engine successfully changes for model 'en' to 'sklearn'.
+2026-04-02 14:40:51,677:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-04-02 14:40:51,699:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-04-02 14:40:51,699:INFO:Soft dependency imported: xgboost: 3.1.2
+2026-04-02 14:40:51,701:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-04-02 14:40:51,733:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-04-02 14:40:51,754:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-04-02 14:40:51,754:INFO:Soft dependency imported: xgboost: 3.1.2
+2026-04-02 14:40:51,755:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-04-02 14:40:51,755:INFO:Engine successfully changes for model 'knn' to 'sklearn'.
+2026-04-02 14:40:51,791:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-04-02 14:40:51,812:INFO:Soft dependency imported: xgboost: 3.1.2
+2026-04-02 14:40:51,813:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-04-02 14:40:51,846:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-04-02 14:40:51,868:INFO:Soft dependency imported: xgboost: 3.1.2
+2026-04-02 14:40:51,869:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-04-02 14:40:51,869:INFO:Engine successfully changes for model 'svm' to 'sklearn'.
+2026-04-02 14:40:51,922:INFO:Soft dependency imported: xgboost: 3.1.2
+2026-04-02 14:40:51,924:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-04-02 14:40:51,979:INFO:Soft dependency imported: xgboost: 3.1.2
+2026-04-02 14:40:51,980:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-04-02 14:40:51,982:INFO:Preparing preprocessing pipeline...
+2026-04-02 14:40:51,982:INFO:Set up simple imputation.
+2026-04-02 14:40:51,995:INFO:Finished creating preprocessing pipeline.
+2026-04-02 14:40:51,998:INFO:Pipeline: Pipeline(memory=FastMemory(location=C:\Users\RXH2025\AppData\Local\Temp\joblib),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['lag_1', 'lag_2', 'lag_3', 'lag_4',
+                                             'lag_5', 'lag_6', 'lag_7', 'lag_8',
+                                             'lag_9', 'lag_10', 'lag_11',
+                                             'lag_12', 'lag_13', 'lag_14',
+                                             'roll_mean_7', 'roll_std_7'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent')))])
+2026-04-02 14:40:51,998:INFO:Creating final display dataframe.
+2026-04-02 14:40:52,043:INFO:Setup _display_container:                     Description             Value
+0                    Session id                 7
+1                        Target                 y
+2                   Target type        Regression
+3           Original data shape         (620, 17)
+4        Transformed data shape         (620, 17)
+5   Transformed train set shape         (434, 17)
+6    Transformed test set shape         (186, 17)
+7              Numeric features                16
+8                    Preprocess              True
+9               Imputation type            simple
+10           Numeric imputation              mean
+11       Categorical imputation              mode
+12               Fold Generator             KFold
+13                  Fold Number                10
+14                     CPU Jobs                -1
+15                      Use GPU             False
+16               Log Experiment             False
+17              Experiment Name  reg-default-name
+18                          USI              73b6
+2026-04-02 14:40:52,117:INFO:Soft dependency imported: xgboost: 3.1.2
+2026-04-02 14:40:52,118:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-04-02 14:40:52,176:INFO:Soft dependency imported: xgboost: 3.1.2
+2026-04-02 14:40:52,177:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-04-02 14:40:52,178:INFO:setup() successfully completed in 4.49s...............
+2026-04-02 14:40:52,178:INFO:Initializing create_model()
+2026-04-02 14:40:52,178:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x000001DAD2FBE7A0>, estimator=lightgbm, fold=None, round=4, cross_validation=True, predict=True, fit_kwargs=None, groups=None, refit=True, probability_threshold=None, experiment_custom_tags=None, verbose=True, system=True, add_to_model_list=True, metrics=None, display=None, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-04-02 14:40:52,178:INFO:Checking exceptions
+2026-04-02 14:40:52,180:INFO:Importing libraries
+2026-04-02 14:40:52,180:INFO:Copying training dataset
+2026-04-02 14:40:52,182:INFO:Defining folds
+2026-04-02 14:40:52,182:INFO:Declaring metric variables
+2026-04-02 14:40:52,182:INFO:Importing untrained model
+2026-04-02 14:40:52,183:INFO:Light Gradient Boosting Machine Imported successfully
+2026-04-02 14:40:52,183:INFO:Starting cross validation
+2026-04-02 14:40:52,202:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-04-02 14:40:55,795:INFO:Calculating mean and std
+2026-04-02 14:40:55,797:INFO:Creating metrics dataframe
+2026-04-02 14:40:55,799:INFO:Finalizing model
+2026-04-02 14:40:55,809:INFO:[LightGBM] [Info] Auto-choosing col-wise multi-threading, the overhead of testing was 0.000263 seconds.
+2026-04-02 14:40:55,809:INFO:You can set `force_col_wise=true` to remove the overhead.
+2026-04-02 14:40:55,809:INFO:[LightGBM] [Info] Total Bins 2320
+2026-04-02 14:40:55,809:INFO:[LightGBM] [Info] Number of data points in the train set: 434, number of used features: 16
+2026-04-02 14:40:55,809:INFO:[LightGBM] [Info] Start training from score 89.836267
+2026-04-02 14:40:55,811:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,813:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,815:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,818:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,820:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,822:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,825:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,827:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,830:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,831:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,833:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,834:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,835:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,837:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,838:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,839:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,840:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,841:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,843:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,844:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,845:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,846:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,847:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,848:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,849:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,851:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,852:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,853:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,854:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,855:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,856:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,858:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,859:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,861:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,862:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,863:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,865:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,867:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,868:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,869:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,870:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,871:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,873:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,874:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,875:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,876:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,877:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,878:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,879:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,880:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,881:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,882:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,883:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,883:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,884:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,884:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,885:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,886:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,887:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,888:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,888:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,889:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,889:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,890:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,891:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,891:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,892:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,893:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,893:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,894:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,895:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,895:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,896:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,896:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,896:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,897:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,897:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,898:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,899:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,900:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,900:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,901:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,901:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,903:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,904:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,904:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,905:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,905:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,906:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,907:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,908:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,909:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,909:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,910:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,911:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,911:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,912:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,912:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,913:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,914:INFO:[LightGBM] [Warning] No further splits with positive gain, best gain: -inf
+2026-04-02 14:40:55,918:INFO:Uploading results into container
+2026-04-02 14:40:55,918:INFO:Uploading model into container now
+2026-04-02 14:40:55,924:INFO:_master_model_container: 1
+2026-04-02 14:40:55,924:INFO:_display_container: 2
+2026-04-02 14:40:55,925:INFO:LGBMRegressor(n_jobs=-1, random_state=7)
+2026-04-02 14:40:55,925:INFO:create_model() successfully completed......................................
+2026-04-02 14:40:56,014:INFO:Initializing save_model()
+2026-04-02 14:40:56,014:INFO:save_model(model=LGBMRegressor(n_jobs=-1, random_state=7), model_name=D:\cursor_projects\smart_manufact\ai-manufacturing-agents\models\supply_lgbm, prep_pipe_=Pipeline(memory=FastMemory(location=C:\Users\RXH2025\AppData\Local\Temp\joblib),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['lag_1', 'lag_2', 'lag_3', 'lag_4',
+                                             'lag_5', 'lag_6', 'lag_7', 'lag_8',
+                                             'lag_9', 'lag_10', 'lag_11',
+                                             'lag_12', 'lag_13', 'lag_14',
+                                             'roll_mean_7', 'roll_std_7'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent')))]), verbose=False, use_case=MLUsecase.REGRESSION, kwargs={})
+2026-04-02 14:40:56,015:INFO:Adding model into prep_pipe
+2026-04-02 14:40:56,019:INFO:D:\cursor_projects\smart_manufact\ai-manufacturing-agents\models\supply_lgbm.pkl saved in current working directory
+2026-04-02 14:40:56,025:INFO:Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['lag_1', 'lag_2', 'lag_3', 'lag_4',
+                                             'lag_5', 'lag_6', 'lag_7', 'lag_8',
+                                             'lag_9', 'lag_10', 'lag_11',
+                                             'lag_12', 'lag_13', 'lag_14',
+                                             'roll_mean_7', 'roll_std_7'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model', LGBMRegressor(n_jobs=-1, random_state=7))])
+2026-04-02 14:40:56,025:INFO:save_model() successfully completed......................................
+2026-04-02 14:40:56,107:INFO:Initializing predict_model()
+2026-04-02 14:40:56,107:INFO:predict_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x000001DAD2FBE7A0>, estimator=LGBMRegressor(n_jobs=-1, random_state=7), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x000001DA844C8D30>)
+2026-04-02 14:40:56,107:INFO:Checking exceptions
+2026-04-02 14:40:56,107:INFO:Preloading libraries
+2026-04-02 14:40:56,107:INFO:Set up data.
+2026-04-02 14:40:56,110:INFO:Set up index.
+2026-04-02 14:41:24,047:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 14:41:24,047:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 14:41:24,047:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 14:41:24,047:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 14:41:24,156:INFO:Initializing load_model()
+2026-04-02 14:41:24,156:INFO:load_model(model_name=D:\cursor_projects\smart_manufact\ai-manufacturing-agents\models\supply_lgbm, platform=None, authentication=None, verbose=True)
+2026-04-02 14:41:24,209:INFO:Initializing predict_model()
+2026-04-02 14:41:24,209:INFO:predict_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x00000293177254B0>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['lag_1', 'lag_2', 'lag_3', 'lag_4',
+                                             'lag_5', 'lag_6', 'lag_7', 'lag_8',
+                                             'lag_9', 'lag_10', 'lag_11',
+                                             'lag_12', 'lag_13', 'lag_14',
+                                             'roll_mean_7', 'roll_std_7'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model', LGBMRegressor(n_jobs=-1, random_state=7))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x000002931772AE60>)
+2026-04-02 14:41:24,209:INFO:Checking exceptions
+2026-04-02 14:41:24,209:INFO:Preloading libraries
+2026-04-02 14:41:24,209:INFO:Set up data.
+2026-04-02 14:41:24,213:INFO:Set up index.
+2026-04-02 14:42:46,676:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 14:42:46,676:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 14:42:46,676:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 14:42:46,676:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 14:42:46,791:INFO:Initializing load_model()
+2026-04-02 14:42:46,791:INFO:load_model(model_name=D:\cursor_projects\smart_manufact\ai-manufacturing-agents\models\supply_lgbm, platform=None, authentication=None, verbose=True)
+2026-04-02 14:42:46,846:INFO:Initializing predict_model()
+2026-04-02 14:42:46,846:INFO:predict_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x00000162605254B0>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['lag_1', 'lag_2', 'lag_3', 'lag_4',
+                                             'lag_5', 'lag_6', 'lag_7', 'lag_8',
+                                             'lag_9', 'lag_10', 'lag_11',
+                                             'lag_12', 'lag_13', 'lag_14',
+                                             'roll_mean_7', 'roll_std_7'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model', LGBMRegressor(n_jobs=-1, random_state=7))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x000001626052AE60>)
+2026-04-02 14:42:46,846:INFO:Checking exceptions
+2026-04-02 14:42:46,846:INFO:Preloading libraries
+2026-04-02 14:42:46,847:INFO:Set up data.
+2026-04-02 14:42:46,850:INFO:Set up index.
+2026-04-02 14:49:14,440:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 14:49:14,440:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 14:49:14,440:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 14:49:14,440:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-04-02 14:49:14,531:INFO:Initializing load_model()
+2026-04-02 14:49:14,531:INFO:load_model(model_name=D:\cursor_projects\smart_manufact\ai-manufacturing-agents\models\supply_lgbm, platform=None, authentication=None, verbose=True)
+2026-04-02 14:49:14,576:INFO:Initializing predict_model()
+2026-04-02 14:49:14,576:INFO:predict_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x0000023702A05120>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['lag_1', 'lag_2', 'lag_3', 'lag_4',
+                                             'lag_5', 'lag_6', 'lag_7', 'lag_8',
+                                             'lag_9', 'lag_10', 'lag_11',
+                                             'lag_12', 'lag_13', 'lag_14',
+                                             'roll_mean_7', 'roll_std_7'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model', LGBMRegressor(n_jobs=-1, random_state=7))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x0000023702A0AE60>)
+2026-04-02 14:49:14,576:INFO:Checking exceptions
+2026-04-02 14:49:14,576:INFO:Preloading libraries
+2026-04-02 14:49:14,577:INFO:Set up data.
+2026-04-02 14:49:14,579:INFO:Set up index.
